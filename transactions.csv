@@ -1,0 +1,2031 @@
+TransactionID,Date,Item,Category,Quantity,UnitPrice
+TXN-10001,2026-10-29 13:05,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10001,2026-10-29 13:05,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10001,2026-10-29 13:05,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10001,2026-10-29 13:05,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10001,2026-10-29 13:05,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10002,2026-10-20 22:41,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10002,2026-10-20 22:41,Corn Tortillas,Bakery,1,3.49
+TXN-10002,2026-10-20 22:41,Fresh Avocados,Produce,1,3.99
+TXN-10002,2026-10-20 22:41,Salsa Verde,Pantry,1,3.99
+TXN-10002,2026-10-20 22:41,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10003,2026-09-25 10:06,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10003,2026-09-25 10:06,Baby Spinach,Produce,1,3.49
+TXN-10003,2026-09-25 10:06,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10004,2026-09-27 16:25,Roma Tomatoes,Produce,1,2.79
+TXN-10004,2026-09-27 16:25,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10005,2026-09-25 15:28,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10005,2026-09-25 15:28,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10005,2026-09-25 15:28,Sparkling Mineral Water,Beverages,3,5.49
+TXN-10006,2026-10-29 14:21,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10006,2026-10-29 14:21,Dark Chocolate 70%,Snacks,3,4.29
+TXN-10006,2026-10-29 14:21,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10006,2026-10-29 14:21,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10006,2026-10-29 14:21,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10007,2026-10-07 08:31,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10007,2026-10-07 08:31,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10007,2026-10-07 08:31,Roasted Almonds,Snacks,3,6.49
+TXN-10008,2026-10-17 17:19,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10008,2026-10-17 17:19,Greek Yogurt,Dairy & Eggs,3,5.49
+TXN-10008,2026-10-17 17:19,Organic Bananas,Produce,2,1.99
+TXN-10008,2026-10-17 17:19,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10009,2026-09-11 18:29,Dark Chocolate 70%,Snacks,3,4.29
+TXN-10009,2026-09-11 18:29,Oat Milk,Dairy & Eggs,2,4.29
+TXN-10009,2026-09-11 18:29,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10009,2026-09-11 18:29,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10010,2026-09-17 14:31,Corn Tortillas,Bakery,2,3.49
+TXN-10010,2026-09-17 14:31,Fresh Blueberries,Produce,2,4.49
+TXN-10010,2026-09-17 14:31,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10010,2026-09-17 14:31,Organic Bananas,Produce,1,1.99
+TXN-10011,2026-10-22 23:39,Brioche Burger Buns,Bakery,1,4.49
+TXN-10011,2026-10-22 23:39,Roma Tomatoes,Produce,3,2.79
+TXN-10011,2026-10-22 23:39,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10011,2026-10-22 23:39,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10012,2026-10-26 13:22,Corn Tortillas,Bakery,1,3.49
+TXN-10012,2026-10-26 13:22,Fresh Avocados,Produce,1,3.99
+TXN-10012,2026-10-26 13:22,Fresh Blueberries,Produce,1,4.49
+TXN-10012,2026-10-26 13:22,Limes (Bag),Produce,1,2.99
+TXN-10012,2026-10-26 13:22,Salsa Verde,Pantry,1,3.99
+TXN-10012,2026-10-26 13:22,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10013,2026-10-28 18:54,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10013,2026-10-28 18:54,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10013,2026-10-28 18:54,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10013,2026-10-28 18:54,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10013,2026-10-28 18:54,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10014,2026-10-08 09:29,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10014,2026-10-08 09:29,Croissants (4-Pack),Bakery,1,5.49
+TXN-10014,2026-10-08 09:29,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10015,2026-09-11 06:57,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10015,2026-09-11 06:57,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10015,2026-09-11 06:57,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10015,2026-09-11 06:57,Croissants (4-Pack),Bakery,1,5.49
+TXN-10015,2026-09-11 06:57,Fresh Basil,Produce,2,2.49
+TXN-10015,2026-09-11 06:57,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10016,2026-10-08 08:04,Fresh Blueberries,Produce,1,4.49
+TXN-10016,2026-10-08 08:04,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10016,2026-10-08 08:04,Organic Bananas,Produce,3,1.99
+TXN-10016,2026-10-08 08:04,Raw Wildflower Honey,Pantry,3,7.49
+TXN-10017,2026-10-21 22:20,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10017,2026-10-21 22:20,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10017,2026-10-21 22:20,Sparkling Mineral Water,Beverages,2,5.49
+TXN-10018,2026-10-19 16:30,Croissants (4-Pack),Bakery,1,5.49
+TXN-10018,2026-10-19 16:30,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10018,2026-10-19 16:30,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10019,2026-09-08 19:20,Corn Tortillas,Bakery,1,3.49
+TXN-10019,2026-09-08 19:20,Croissants (4-Pack),Bakery,1,5.49
+TXN-10019,2026-09-08 19:20,Fresh Avocados,Produce,3,3.99
+TXN-10019,2026-09-08 19:20,Raw Wildflower Honey,Pantry,3,7.49
+TXN-10019,2026-09-08 19:20,Salsa Verde,Pantry,1,3.99
+TXN-10019,2026-09-08 19:20,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10020,2026-09-25 11:35,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10020,2026-09-25 11:35,Croissants (4-Pack),Bakery,1,5.49
+TXN-10020,2026-09-25 11:35,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10020,2026-09-25 11:35,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10020,2026-09-25 11:35,Salsa Verde,Pantry,1,3.99
+TXN-10020,2026-09-25 11:35,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10021,2026-10-26 09:31,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10021,2026-10-26 09:31,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10022,2026-09-26 12:40,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10022,2026-09-26 12:40,Baby Spinach,Produce,2,3.49
+TXN-10022,2026-09-26 12:40,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10022,2026-09-26 12:40,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10022,2026-09-26 12:40,Roma Tomatoes,Produce,1,2.79
+TXN-10023,2026-09-14 19:45,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10023,2026-09-14 19:45,Corn Tortillas,Bakery,1,3.49
+TXN-10023,2026-09-14 19:45,Fresh Avocados,Produce,1,3.99
+TXN-10023,2026-09-14 19:45,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10024,2026-09-22 21:24,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10024,2026-09-22 21:24,Roma Tomatoes,Produce,2,2.79
+TXN-10024,2026-09-22 21:24,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10025,2026-09-21 14:09,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10026,2026-09-18 22:08,Corn Tortillas,Bakery,1,3.49
+TXN-10026,2026-09-18 22:08,Fresh Avocados,Produce,3,3.99
+TXN-10026,2026-09-18 22:08,Limes (Bag),Produce,1,2.99
+TXN-10026,2026-09-18 22:08,Salsa Verde,Pantry,1,3.99
+TXN-10026,2026-09-18 22:08,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10027,2026-09-29 21:29,Corn Tortillas,Bakery,2,3.49
+TXN-10027,2026-09-29 21:29,Roasted Almonds,Snacks,1,6.49
+TXN-10027,2026-09-29 21:29,Salsa Verde,Pantry,1,3.99
+TXN-10027,2026-09-29 21:29,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10028,2026-10-01 09:34,Baby Spinach,Produce,1,3.49
+TXN-10028,2026-10-01 09:34,Corn Tortillas,Bakery,1,3.49
+TXN-10028,2026-10-01 09:34,Matcha Green Tea,Beverages,3,8.99
+TXN-10028,2026-10-01 09:34,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10029,2026-09-17 04:25,Matcha Green Tea,Beverages,1,8.99
+TXN-10029,2026-09-17 04:25,Oat Milk,Dairy & Eggs,2,4.29
+TXN-10029,2026-09-17 04:25,Orange Juice,Beverages,2,4.79
+TXN-10029,2026-09-17 04:25,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10030,2026-09-09 01:29,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10030,2026-09-09 01:29,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10030,2026-09-09 01:29,Corn Tortillas,Bakery,1,3.49
+TXN-10030,2026-09-09 01:29,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10031,2026-09-07 23:20,Artisan Sourdough Bread,Bakery,3,5.99
+TXN-10031,2026-09-07 23:20,Brioche Burger Buns,Bakery,1,4.49
+TXN-10031,2026-09-07 23:20,Corn Tortillas,Bakery,1,3.49
+TXN-10031,2026-09-07 23:20,Limes (Bag),Produce,1,2.99
+TXN-10031,2026-09-07 23:20,Salsa Verde,Pantry,2,3.99
+TXN-10031,2026-09-07 23:20,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10032,2026-10-13 15:16,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10032,2026-10-13 15:16,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10033,2026-09-15 19:56,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10033,2026-09-15 19:56,Baby Spinach,Produce,1,3.49
+TXN-10033,2026-09-15 19:56,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10033,2026-09-15 19:56,Fresh Avocados,Produce,2,3.99
+TXN-10033,2026-09-15 19:56,Fresh Basil,Produce,1,2.49
+TXN-10033,2026-09-15 19:56,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10034,2026-10-06 05:00,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10034,2026-10-06 05:00,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10034,2026-10-06 05:00,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10034,2026-10-06 05:00,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10035,2026-10-23 17:51,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10035,2026-10-23 17:51,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10035,2026-10-23 17:51,Roma Tomatoes,Produce,1,2.79
+TXN-10036,2026-09-21 07:35,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10036,2026-09-21 07:35,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10036,2026-09-21 07:35,Roasted Almonds,Snacks,1,6.49
+TXN-10036,2026-09-21 07:35,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10037,2026-09-03 19:27,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10037,2026-09-03 19:27,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10037,2026-09-03 19:27,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10037,2026-09-03 19:27,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10037,2026-09-03 19:27,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10038,2026-10-03 04:45,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10038,2026-10-03 04:45,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10038,2026-10-03 04:45,Artisan Sourdough Bread,Bakery,3,5.99
+TXN-10038,2026-10-03 04:45,Fresh Basil,Produce,1,2.49
+TXN-10039,2026-09-24 16:01,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10039,2026-09-24 16:01,Baby Spinach,Produce,1,3.49
+TXN-10039,2026-09-24 16:01,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10039,2026-09-24 16:01,Fresh Avocados,Produce,1,3.99
+TXN-10040,2026-09-19 09:30,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10040,2026-09-19 09:30,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10040,2026-09-19 09:30,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10040,2026-09-19 09:30,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10041,2026-10-30 06:49,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10041,2026-10-30 06:49,Roma Tomatoes,Produce,1,2.79
+TXN-10041,2026-10-30 06:49,Salsa Verde,Pantry,1,3.99
+TXN-10042,2026-10-27 09:43,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10042,2026-10-27 09:43,Baby Spinach,Produce,1,3.49
+TXN-10042,2026-10-27 09:43,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10042,2026-10-27 09:43,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10042,2026-10-27 09:43,Fresh Avocados,Produce,1,3.99
+TXN-10043,2026-10-15 17:19,Fresh Basil,Produce,1,2.49
+TXN-10043,2026-10-15 17:19,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10043,2026-10-15 17:19,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10044,2026-10-14 16:17,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10044,2026-10-14 16:17,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10044,2026-10-14 16:17,Organic Bananas,Produce,1,1.99
+TXN-10044,2026-10-14 16:17,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10045,2026-09-26 00:04,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10045,2026-09-26 00:04,Artisan Penne Pasta,Pantry,3,2.99
+TXN-10045,2026-09-26 00:04,Fresh Basil,Produce,1,2.49
+TXN-10045,2026-09-26 00:04,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10045,2026-09-26 00:04,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10045,2026-09-26 00:04,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10046,2026-09-22 01:11,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10046,2026-09-22 01:11,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10046,2026-09-22 01:11,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10046,2026-09-22 01:11,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10046,2026-09-22 01:11,Roma Tomatoes,Produce,1,2.79
+TXN-10047,2026-10-14 19:51,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10047,2026-10-14 19:51,Croissants (4-Pack),Bakery,1,5.49
+TXN-10047,2026-10-14 19:51,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10047,2026-10-14 19:51,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10047,2026-10-14 19:51,Orange Juice,Beverages,2,4.79
+TXN-10047,2026-10-14 19:51,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10048,2026-10-11 15:23,Aged Parmesan Cheese,Dairy & Eggs,3,6.99
+TXN-10048,2026-10-11 15:23,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10048,2026-10-11 15:23,Fresh Basil,Produce,1,2.49
+TXN-10048,2026-10-11 15:23,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10049,2026-09-15 15:20,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10049,2026-09-15 15:20,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10049,2026-09-15 15:20,Fresh Basil,Produce,1,2.49
+TXN-10049,2026-09-15 15:20,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10050,2026-09-22 14:10,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10050,2026-09-22 14:10,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10050,2026-09-22 14:10,Roasted Almonds,Snacks,2,6.49
+TXN-10051,2026-09-07 20:14,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10051,2026-09-07 20:14,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10052,2026-10-20 11:51,Croissants (4-Pack),Bakery,1,5.49
+TXN-10052,2026-10-20 11:51,Fresh Blueberries,Produce,1,4.49
+TXN-10052,2026-10-20 11:51,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10052,2026-10-20 11:51,Organic Bananas,Produce,1,1.99
+TXN-10052,2026-10-20 11:51,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10053,2026-09-26 15:53,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10053,2026-09-26 15:53,Croissants (4-Pack),Bakery,1,5.49
+TXN-10053,2026-09-26 15:53,Fresh Blueberries,Produce,1,4.49
+TXN-10053,2026-09-26 15:53,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10053,2026-09-26 15:53,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10053,2026-09-26 15:53,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10053,2026-09-26 15:53,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10054,2026-09-11 21:29,Brioche Burger Buns,Bakery,1,4.49
+TXN-10054,2026-09-11 21:29,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10054,2026-09-11 21:29,Roma Tomatoes,Produce,1,2.79
+TXN-10054,2026-09-11 21:29,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10055,2026-09-19 20:55,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10055,2026-09-19 20:55,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10055,2026-09-19 20:55,Fresh Basil,Produce,1,2.49
+TXN-10055,2026-09-19 20:55,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10056,2026-09-11 16:06,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10056,2026-09-11 16:06,Fresh Avocados,Produce,1,3.99
+TXN-10056,2026-09-11 16:06,Limes (Bag),Produce,1,2.99
+TXN-10056,2026-09-11 16:06,Salsa Verde,Pantry,2,3.99
+TXN-10056,2026-09-11 16:06,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10056,2026-09-11 16:06,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10056,2026-09-11 16:06,Sparkling Mineral Water,Beverages,2,5.49
+TXN-10057,2026-09-25 15:53,Croissants (4-Pack),Bakery,1,5.49
+TXN-10057,2026-09-25 15:53,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10057,2026-09-25 15:53,Orange Juice,Beverages,1,4.79
+TXN-10057,2026-09-25 15:53,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10058,2026-10-12 18:57,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10058,2026-10-12 18:57,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10059,2026-10-06 01:03,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10060,2026-10-25 01:31,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10060,2026-10-25 01:31,Roma Tomatoes,Produce,1,2.79
+TXN-10061,2026-10-30 22:38,Brioche Burger Buns,Bakery,2,4.49
+TXN-10061,2026-10-30 22:38,Roma Tomatoes,Produce,2,2.79
+TXN-10061,2026-10-30 22:38,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10062,2026-10-05 22:23,Brioche Burger Buns,Bakery,1,4.49
+TXN-10062,2026-10-05 22:23,Roma Tomatoes,Produce,2,2.79
+TXN-10062,2026-10-05 22:23,Sea Salt Kettle Chips,Snacks,3,3.79
+TXN-10063,2026-09-09 13:41,Corn Tortillas,Bakery,1,3.49
+TXN-10063,2026-09-09 13:41,Fresh Avocados,Produce,1,3.99
+TXN-10063,2026-09-09 13:41,Salsa Verde,Pantry,1,3.99
+TXN-10063,2026-09-09 13:41,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10064,2026-09-23 13:42,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10064,2026-09-23 13:42,Orange Juice,Beverages,1,4.79
+TXN-10064,2026-09-23 13:42,Organic Bananas,Produce,1,1.99
+TXN-10064,2026-09-23 13:42,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10065,2026-10-13 16:36,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10065,2026-10-13 16:36,Croissants (4-Pack),Bakery,1,5.49
+TXN-10065,2026-10-13 16:36,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10065,2026-10-13 16:36,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10065,2026-10-13 16:36,Fresh Blueberries,Produce,1,4.49
+TXN-10065,2026-10-13 16:36,Roasted Almonds,Snacks,3,6.49
+TXN-10066,2026-09-28 05:11,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10066,2026-09-28 05:11,Grass-Fed Butter,Dairy & Eggs,2,4.99
+TXN-10067,2026-09-27 09:27,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10067,2026-09-27 09:27,Brioche Burger Buns,Bakery,1,4.49
+TXN-10067,2026-09-27 09:27,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10067,2026-09-27 09:27,Fresh Avocados,Produce,1,3.99
+TXN-10067,2026-09-27 09:27,Sparkling Mineral Water,Beverages,2,5.49
+TXN-10068,2026-09-17 07:56,Croissants (4-Pack),Bakery,2,5.49
+TXN-10068,2026-09-17 07:56,Salsa Verde,Pantry,3,3.99
+TXN-10069,2026-09-28 04:59,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10069,2026-09-28 04:59,Baby Spinach,Produce,1,3.49
+TXN-10069,2026-09-28 04:59,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10070,2026-09-02 14:39,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10070,2026-09-02 14:39,Artisan Penne Pasta,Pantry,3,2.99
+TXN-10070,2026-09-02 14:39,Fresh Basil,Produce,1,2.49
+TXN-10070,2026-09-02 14:39,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10070,2026-09-02 14:39,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10071,2026-10-29 04:18,Croissants (4-Pack),Bakery,1,5.49
+TXN-10071,2026-10-29 04:18,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10071,2026-10-29 04:18,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10072,2026-10-05 02:44,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10072,2026-10-05 02:44,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10073,2026-10-15 21:14,Oat Milk,Dairy & Eggs,3,4.29
+TXN-10073,2026-10-15 21:14,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10073,2026-10-15 21:14,Sparkling Mineral Water,Beverages,2,5.49
+TXN-10074,2026-10-30 00:53,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10074,2026-10-30 00:53,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10074,2026-10-30 00:53,Roma Tomatoes,Produce,1,2.79
+TXN-10075,2026-10-01 16:48,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10075,2026-10-01 16:48,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10075,2026-10-01 16:48,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10075,2026-10-01 16:48,Fresh Basil,Produce,3,2.49
+TXN-10075,2026-10-01 16:48,San Marzano Tomato Sauce,Pantry,3,4.49
+TXN-10076,2026-10-20 12:22,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10076,2026-10-20 12:22,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10076,2026-10-20 12:22,Fresh Basil,Produce,1,2.49
+TXN-10076,2026-10-20 12:22,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10077,2026-10-09 15:51,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10077,2026-10-09 15:51,Fresh Blueberries,Produce,3,4.49
+TXN-10077,2026-10-09 15:51,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10077,2026-10-09 15:51,Organic Bananas,Produce,1,1.99
+TXN-10077,2026-10-09 15:51,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10077,2026-10-09 15:51,Roasted Almonds,Snacks,1,6.49
+TXN-10078,2026-10-15 23:15,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10078,2026-10-15 23:15,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10078,2026-10-15 23:15,Limes (Bag),Produce,2,2.99
+TXN-10078,2026-10-15 23:15,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10078,2026-10-15 23:15,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10079,2026-09-20 21:58,Corn Tortillas,Bakery,1,3.49
+TXN-10079,2026-09-20 21:58,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10079,2026-09-20 21:58,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10079,2026-09-20 21:58,Roasted Almonds,Snacks,2,6.49
+TXN-10079,2026-09-20 21:58,Salsa Verde,Pantry,1,3.99
+TXN-10079,2026-09-20 21:58,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10080,2026-10-22 11:03,Croissants (4-Pack),Bakery,1,5.49
+TXN-10080,2026-10-22 11:03,Fresh Blueberries,Produce,1,4.49
+TXN-10080,2026-10-22 11:03,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10081,2026-09-21 18:07,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10081,2026-09-21 18:07,Croissants (4-Pack),Bakery,1,5.49
+TXN-10081,2026-09-21 18:07,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10081,2026-09-21 18:07,Orange Juice,Beverages,1,4.79
+TXN-10081,2026-09-21 18:07,Roma Tomatoes,Produce,1,2.79
+TXN-10082,2026-09-14 09:11,Fresh Blueberries,Produce,1,4.49
+TXN-10082,2026-09-14 09:11,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10082,2026-09-14 09:11,Organic Bananas,Produce,1,1.99
+TXN-10082,2026-09-14 09:11,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10083,2026-09-30 20:52,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10083,2026-09-30 20:52,Baby Spinach,Produce,1,3.49
+TXN-10083,2026-09-30 20:52,Brioche Burger Buns,Bakery,1,4.49
+TXN-10083,2026-09-30 20:52,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10083,2026-09-30 20:52,Fresh Avocados,Produce,1,3.99
+TXN-10083,2026-09-30 20:52,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10084,2026-10-25 07:58,Corn Tortillas,Bakery,1,3.49
+TXN-10084,2026-10-25 07:58,Croissants (4-Pack),Bakery,2,5.49
+TXN-10084,2026-10-25 07:58,Fresh Blueberries,Produce,1,4.49
+TXN-10084,2026-10-25 07:58,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10084,2026-10-25 07:58,Organic Bananas,Produce,1,1.99
+TXN-10084,2026-10-25 07:58,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10085,2026-10-03 13:56,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10085,2026-10-03 13:56,Baby Spinach,Produce,1,3.49
+TXN-10085,2026-10-03 13:56,Grass-Fed Butter,Dairy & Eggs,3,4.99
+TXN-10086,2026-09-16 23:42,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10086,2026-09-16 23:42,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10087,2026-09-08 12:03,Corn Tortillas,Bakery,1,3.49
+TXN-10087,2026-09-08 12:03,Fresh Avocados,Produce,1,3.99
+TXN-10087,2026-09-08 12:03,Limes (Bag),Produce,1,2.99
+TXN-10087,2026-09-08 12:03,Salsa Verde,Pantry,1,3.99
+TXN-10087,2026-09-08 12:03,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10088,2026-09-15 06:11,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10088,2026-09-15 06:11,Baby Spinach,Produce,1,3.49
+TXN-10088,2026-09-15 06:11,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10088,2026-09-15 06:11,Fresh Avocados,Produce,1,3.99
+TXN-10089,2026-09-15 02:01,Corn Tortillas,Bakery,1,3.49
+TXN-10089,2026-09-15 02:01,Dark Chocolate 70%,Snacks,3,4.29
+TXN-10089,2026-09-15 02:01,Fresh Avocados,Produce,1,3.99
+TXN-10089,2026-09-15 02:01,Salsa Verde,Pantry,1,3.99
+TXN-10089,2026-09-15 02:01,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10089,2026-09-15 02:01,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10090,2026-09-05 01:51,Arabica Coffee Beans,Beverages,3,11.99
+TXN-10090,2026-09-05 01:51,Corn Tortillas,Bakery,1,3.49
+TXN-10090,2026-09-05 01:51,Croissants (4-Pack),Bakery,1,5.49
+TXN-10090,2026-09-05 01:51,Limes (Bag),Produce,1,2.99
+TXN-10090,2026-09-05 01:51,Salsa Verde,Pantry,2,3.99
+TXN-10090,2026-09-05 01:51,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10090,2026-09-05 01:51,Sparkling Mineral Water,Beverages,2,5.49
+TXN-10091,2026-10-25 18:21,Artisan Sourdough Bread,Bakery,3,5.99
+TXN-10091,2026-10-25 18:21,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10091,2026-10-25 18:21,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10091,2026-10-25 18:21,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10092,2026-09-14 05:12,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10092,2026-09-14 05:12,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10092,2026-09-14 05:12,Roasted Almonds,Snacks,1,6.49
+TXN-10092,2026-09-14 05:12,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10093,2026-10-19 06:10,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10093,2026-10-19 06:10,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10093,2026-10-19 06:10,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10093,2026-10-19 06:10,Grass-Fed Butter,Dairy & Eggs,2,4.99
+TXN-10093,2026-10-19 06:10,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10094,2026-10-20 11:23,Croissants (4-Pack),Bakery,1,5.49
+TXN-10094,2026-10-20 11:23,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10095,2026-09-17 19:18,Croissants (4-Pack),Bakery,1,5.49
+TXN-10095,2026-09-17 19:18,Orange Juice,Beverages,1,4.79
+TXN-10096,2026-09-27 06:41,Baby Spinach,Produce,1,3.49
+TXN-10096,2026-09-27 06:41,Fresh Avocados,Produce,3,3.99
+TXN-10097,2026-10-11 10:44,Corn Tortillas,Bakery,2,3.49
+TXN-10097,2026-10-11 10:44,Fresh Avocados,Produce,1,3.99
+TXN-10097,2026-10-11 10:44,Limes (Bag),Produce,1,2.99
+TXN-10098,2026-10-05 03:10,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10098,2026-10-05 03:10,Organic Bananas,Produce,1,1.99
+TXN-10099,2026-09-21 13:17,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10099,2026-09-21 13:17,Croissants (4-Pack),Bakery,1,5.49
+TXN-10100,2026-09-30 08:25,Corn Tortillas,Bakery,1,3.49
+TXN-10100,2026-09-30 08:25,Matcha Green Tea,Beverages,1,8.99
+TXN-10100,2026-09-30 08:25,Roasted Almonds,Snacks,2,6.49
+TXN-10100,2026-09-30 08:25,Salsa Verde,Pantry,1,3.99
+TXN-10101,2026-10-26 18:22,Fresh Blueberries,Produce,1,4.49
+TXN-10101,2026-10-26 18:22,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10101,2026-10-26 18:22,Organic Bananas,Produce,1,1.99
+TXN-10101,2026-10-26 18:22,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10102,2026-09-14 09:53,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10102,2026-09-14 09:53,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10102,2026-09-14 09:53,Fresh Basil,Produce,1,2.49
+TXN-10102,2026-09-14 09:53,Grass-Fed Butter,Dairy & Eggs,2,4.99
+TXN-10102,2026-09-14 09:53,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10103,2026-10-06 13:24,Brioche Burger Buns,Bakery,1,4.49
+TXN-10103,2026-10-06 13:24,Roma Tomatoes,Produce,1,2.79
+TXN-10103,2026-10-06 13:24,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10104,2026-10-29 20:27,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10104,2026-10-29 20:27,Croissants (4-Pack),Bakery,2,5.49
+TXN-10104,2026-10-29 20:27,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10105,2026-09-28 01:17,Croissants (4-Pack),Bakery,2,5.49
+TXN-10105,2026-09-28 01:17,Matcha Green Tea,Beverages,1,8.99
+TXN-10105,2026-09-28 01:17,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10106,2026-10-04 20:12,Corn Tortillas,Bakery,1,3.49
+TXN-10106,2026-10-04 20:12,Fresh Avocados,Produce,1,3.99
+TXN-10106,2026-10-04 20:12,Salsa Verde,Pantry,1,3.99
+TXN-10106,2026-10-04 20:12,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10107,2026-09-17 18:27,Fresh Blueberries,Produce,1,4.49
+TXN-10107,2026-09-17 18:27,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10107,2026-09-17 18:27,Organic Bananas,Produce,2,1.99
+TXN-10107,2026-09-17 18:27,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10108,2026-10-10 22:23,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10108,2026-10-10 22:23,Fresh Basil,Produce,2,2.49
+TXN-10108,2026-10-10 22:23,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10109,2026-09-07 11:07,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10109,2026-09-07 11:07,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10109,2026-09-07 11:07,Fresh Basil,Produce,1,2.49
+TXN-10109,2026-09-07 11:07,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10109,2026-09-07 11:07,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10110,2026-09-11 16:04,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10110,2026-09-11 16:04,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10110,2026-09-11 16:04,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10110,2026-09-11 16:04,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10111,2026-10-12 11:45,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10111,2026-10-12 11:45,Orange Juice,Beverages,1,4.79
+TXN-10112,2026-09-28 15:30,Croissants (4-Pack),Bakery,1,5.49
+TXN-10112,2026-09-28 15:30,Orange Juice,Beverages,1,4.79
+TXN-10113,2026-10-04 04:38,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10113,2026-10-04 04:38,Organic Bananas,Produce,1,1.99
+TXN-10113,2026-10-04 04:38,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10113,2026-10-04 04:38,Salsa Verde,Pantry,1,3.99
+TXN-10113,2026-10-04 04:38,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10114,2026-09-13 00:36,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10114,2026-09-13 00:36,Roasted Almonds,Snacks,1,6.49
+TXN-10115,2026-09-15 06:31,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10115,2026-09-15 06:31,Artisan Penne Pasta,Pantry,3,2.99
+TXN-10115,2026-09-15 06:31,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10116,2026-10-28 05:37,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10116,2026-10-28 05:37,Arabica Coffee Beans,Beverages,3,11.99
+TXN-10116,2026-10-28 05:37,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10116,2026-10-28 05:37,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10116,2026-10-28 05:37,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10117,2026-10-23 10:06,Corn Tortillas,Bakery,1,3.49
+TXN-10117,2026-10-23 10:06,Fresh Avocados,Produce,1,3.99
+TXN-10117,2026-10-23 10:06,Limes (Bag),Produce,1,2.99
+TXN-10117,2026-10-23 10:06,Salsa Verde,Pantry,1,3.99
+TXN-10118,2026-09-14 10:05,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10118,2026-09-14 10:05,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10118,2026-09-14 10:05,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10119,2026-09-10 03:44,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10120,2026-09-15 20:20,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10120,2026-09-15 20:20,Fresh Blueberries,Produce,1,4.49
+TXN-10120,2026-09-15 20:20,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10120,2026-09-15 20:20,Organic Bananas,Produce,1,1.99
+TXN-10120,2026-09-15 20:20,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10121,2026-10-20 04:40,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10121,2026-10-20 04:40,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10121,2026-10-20 04:40,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10121,2026-10-20 04:40,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10122,2026-09-08 00:52,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10122,2026-09-08 00:52,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10122,2026-09-08 00:52,Extra Virgin Olive Oil,Pantry,2,9.99
+TXN-10123,2026-09-14 11:24,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10123,2026-09-14 11:24,Croissants (4-Pack),Bakery,1,5.49
+TXN-10123,2026-09-14 11:24,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10123,2026-09-14 11:24,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10123,2026-09-14 11:24,Organic Bananas,Produce,1,1.99
+TXN-10123,2026-09-14 11:24,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10124,2026-10-17 17:44,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10124,2026-10-17 17:44,Fresh Blueberries,Produce,2,4.49
+TXN-10124,2026-10-17 17:44,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10124,2026-10-17 17:44,Organic Bananas,Produce,1,1.99
+TXN-10125,2026-09-25 12:18,Roma Tomatoes,Produce,1,2.79
+TXN-10125,2026-09-25 12:18,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10125,2026-09-25 12:18,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10126,2026-10-05 22:47,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10126,2026-10-05 22:47,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10126,2026-10-05 22:47,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10126,2026-10-05 22:47,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10127,2026-10-14 06:29,Croissants (4-Pack),Bakery,1,5.49
+TXN-10127,2026-10-14 06:29,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10127,2026-10-14 06:29,Fresh Blueberries,Produce,1,4.49
+TXN-10127,2026-10-14 06:29,Orange Juice,Beverages,1,4.79
+TXN-10127,2026-10-14 06:29,Organic Bananas,Produce,2,1.99
+TXN-10128,2026-10-29 21:34,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10128,2026-10-29 21:34,Baby Spinach,Produce,2,3.49
+TXN-10128,2026-10-29 21:34,Corn Tortillas,Bakery,1,3.49
+TXN-10128,2026-10-29 21:34,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10128,2026-10-29 21:34,Fresh Basil,Produce,1,2.49
+TXN-10128,2026-10-29 21:34,Salsa Verde,Pantry,1,3.99
+TXN-10129,2026-10-07 06:07,Croissants (4-Pack),Bakery,1,5.49
+TXN-10129,2026-10-07 06:07,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10129,2026-10-07 06:07,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10130,2026-10-22 11:59,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10130,2026-10-22 11:59,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10130,2026-10-22 11:59,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10130,2026-10-22 11:59,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10131,2026-09-13 20:33,Grass-Fed Butter,Dairy & Eggs,3,4.99
+TXN-10131,2026-09-13 20:33,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10131,2026-09-13 20:33,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10132,2026-09-09 11:40,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10132,2026-09-09 11:40,Raw Wildflower Honey,Pantry,3,7.49
+TXN-10132,2026-09-09 11:40,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10132,2026-09-09 11:40,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10132,2026-09-09 11:40,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10133,2026-10-23 00:58,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10133,2026-10-23 00:58,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10134,2026-09-11 14:19,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10134,2026-09-11 14:19,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10134,2026-09-11 14:19,Fresh Blueberries,Produce,1,4.49
+TXN-10134,2026-09-11 14:19,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10134,2026-09-11 14:19,Roma Tomatoes,Produce,1,2.79
+TXN-10135,2026-09-30 19:10,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10135,2026-09-30 19:10,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10135,2026-09-30 19:10,Fresh Blueberries,Produce,1,4.49
+TXN-10135,2026-09-30 19:10,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10135,2026-09-30 19:10,Organic Bananas,Produce,2,1.99
+TXN-10135,2026-09-30 19:10,Roasted Almonds,Snacks,2,6.49
+TXN-10136,2026-09-12 00:44,Aged Parmesan Cheese,Dairy & Eggs,3,6.99
+TXN-10136,2026-09-12 00:44,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10136,2026-09-12 00:44,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10137,2026-10-14 04:47,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10137,2026-10-14 04:47,Fresh Avocados,Produce,1,3.99
+TXN-10138,2026-10-04 06:34,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10138,2026-10-04 06:34,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10138,2026-10-04 06:34,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10138,2026-10-04 06:34,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10139,2026-10-24 10:09,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10139,2026-10-24 10:09,Fresh Blueberries,Produce,1,4.49
+TXN-10139,2026-10-24 10:09,Organic Bananas,Produce,2,1.99
+TXN-10139,2026-10-24 10:09,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10140,2026-10-23 23:35,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10140,2026-10-23 23:35,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10140,2026-10-23 23:35,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10140,2026-10-23 23:35,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10141,2026-10-09 14:32,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10142,2026-10-20 10:22,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10143,2026-09-21 14:43,Croissants (4-Pack),Bakery,1,5.49
+TXN-10143,2026-09-21 14:43,Orange Juice,Beverages,1,4.79
+TXN-10143,2026-09-21 14:43,Roma Tomatoes,Produce,1,2.79
+TXN-10144,2026-09-18 11:59,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10144,2026-09-18 11:59,Roasted Almonds,Snacks,1,6.49
+TXN-10145,2026-10-25 09:44,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10145,2026-10-25 09:44,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10145,2026-10-25 09:44,Grass-Fed Butter,Dairy & Eggs,2,4.99
+TXN-10145,2026-10-25 09:44,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10146,2026-09-27 16:09,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10146,2026-09-27 16:09,Fresh Basil,Produce,1,2.49
+TXN-10146,2026-09-27 16:09,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10147,2026-09-21 11:07,Corn Tortillas,Bakery,1,3.49
+TXN-10147,2026-09-21 11:07,Fresh Avocados,Produce,2,3.99
+TXN-10147,2026-09-21 11:07,Limes (Bag),Produce,1,2.99
+TXN-10147,2026-09-21 11:07,Salsa Verde,Pantry,1,3.99
+TXN-10147,2026-09-21 11:07,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10148,2026-10-05 14:38,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10148,2026-10-05 14:38,Croissants (4-Pack),Bakery,2,5.49
+TXN-10148,2026-10-05 14:38,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10149,2026-10-09 06:07,Fresh Blueberries,Produce,2,4.49
+TXN-10149,2026-10-09 06:07,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10149,2026-10-09 06:07,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10149,2026-10-09 06:07,Organic Bananas,Produce,1,1.99
+TXN-10149,2026-10-09 06:07,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10150,2026-09-07 23:14,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10150,2026-09-07 23:14,Croissants (4-Pack),Bakery,2,5.49
+TXN-10150,2026-09-07 23:14,Organic Whole Milk,Dairy & Eggs,3,4.49
+TXN-10151,2026-09-12 00:31,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10151,2026-09-12 00:31,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10151,2026-09-12 00:31,Fresh Avocados,Produce,1,3.99
+TXN-10152,2026-10-19 22:01,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10152,2026-10-19 22:01,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10153,2026-10-22 13:06,Baby Spinach,Produce,1,3.49
+TXN-10153,2026-10-22 13:06,Croissants (4-Pack),Bakery,2,5.49
+TXN-10153,2026-10-22 13:06,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10153,2026-10-22 13:06,Orange Juice,Beverages,1,4.79
+TXN-10154,2026-10-02 01:40,Aged Parmesan Cheese,Dairy & Eggs,3,6.99
+TXN-10154,2026-10-02 01:40,Fresh Basil,Produce,3,2.49
+TXN-10154,2026-10-02 01:40,Fresh Blueberries,Produce,1,4.49
+TXN-10154,2026-10-02 01:40,Roma Tomatoes,Produce,2,2.79
+TXN-10155,2026-09-08 02:37,Brioche Burger Buns,Bakery,1,4.49
+TXN-10155,2026-09-08 02:37,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10155,2026-09-08 02:37,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10156,2026-10-27 11:03,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10156,2026-10-27 11:03,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10156,2026-10-27 11:03,Roasted Almonds,Snacks,3,6.49
+TXN-10157,2026-09-02 21:41,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10157,2026-09-02 21:41,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10157,2026-09-02 21:41,Fresh Blueberries,Produce,1,4.49
+TXN-10157,2026-09-02 21:41,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10157,2026-09-02 21:41,Organic Bananas,Produce,1,1.99
+TXN-10158,2026-10-22 18:30,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10158,2026-10-22 18:30,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10158,2026-10-22 18:30,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10158,2026-10-22 18:30,Fresh Basil,Produce,1,2.49
+TXN-10158,2026-10-22 18:30,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10159,2026-10-10 20:08,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10160,2026-10-22 22:24,Corn Tortillas,Bakery,2,3.49
+TXN-10160,2026-10-22 22:24,Fresh Avocados,Produce,1,3.99
+TXN-10160,2026-10-22 22:24,Fresh Blueberries,Produce,1,4.49
+TXN-10160,2026-10-22 22:24,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10161,2026-10-06 18:22,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10161,2026-10-06 18:22,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10161,2026-10-06 18:22,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10161,2026-10-06 18:22,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10162,2026-10-27 05:15,Artisan Sourdough Bread,Bakery,3,5.99
+TXN-10162,2026-10-27 05:15,Brioche Burger Buns,Bakery,1,4.49
+TXN-10162,2026-10-27 05:15,Roma Tomatoes,Produce,1,2.79
+TXN-10162,2026-10-27 05:15,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10162,2026-10-27 05:15,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10163,2026-10-27 15:38,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10163,2026-10-27 15:38,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10163,2026-10-27 15:38,Fresh Basil,Produce,1,2.49
+TXN-10163,2026-10-27 15:38,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10164,2026-09-29 09:40,Corn Tortillas,Bakery,1,3.49
+TXN-10164,2026-09-29 09:40,Fresh Avocados,Produce,1,3.99
+TXN-10164,2026-09-29 09:40,Limes (Bag),Produce,1,2.99
+TXN-10164,2026-09-29 09:40,Salsa Verde,Pantry,1,3.99
+TXN-10164,2026-09-29 09:40,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10165,2026-10-06 09:48,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10165,2026-10-06 09:48,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10165,2026-10-06 09:48,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10165,2026-10-06 09:48,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10166,2026-09-28 18:04,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10166,2026-09-28 18:04,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10166,2026-09-28 18:04,Fresh Basil,Produce,1,2.49
+TXN-10166,2026-09-28 18:04,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10167,2026-09-13 16:13,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10167,2026-09-13 16:13,Fresh Blueberries,Produce,1,4.49
+TXN-10167,2026-09-13 16:13,Organic Bananas,Produce,3,1.99
+TXN-10167,2026-09-13 16:13,San Marzano Tomato Sauce,Pantry,3,4.49
+TXN-10168,2026-09-27 20:55,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10168,2026-09-27 20:55,Fresh Avocados,Produce,1,3.99
+TXN-10168,2026-09-27 20:55,Limes (Bag),Produce,1,2.99
+TXN-10168,2026-09-27 20:55,Sea Salt Kettle Chips,Snacks,3,3.79
+TXN-10169,2026-09-20 10:14,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10169,2026-09-20 10:14,Corn Tortillas,Bakery,1,3.49
+TXN-10169,2026-09-20 10:14,Croissants (4-Pack),Bakery,1,5.49
+TXN-10169,2026-09-20 10:14,Fresh Avocados,Produce,1,3.99
+TXN-10169,2026-09-20 10:14,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10170,2026-10-19 23:35,Fresh Blueberries,Produce,1,4.49
+TXN-10170,2026-10-19 23:35,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10170,2026-10-19 23:35,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10171,2026-10-27 02:39,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10171,2026-10-27 02:39,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10171,2026-10-27 02:39,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10171,2026-10-27 02:39,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10172,2026-10-23 16:52,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10172,2026-10-23 16:52,Artisan Penne Pasta,Pantry,3,2.99
+TXN-10172,2026-10-23 16:52,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10172,2026-10-23 16:52,Fresh Basil,Produce,1,2.49
+TXN-10172,2026-10-23 16:52,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10172,2026-10-23 16:52,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10173,2026-10-15 07:13,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10173,2026-10-15 07:13,Extra Virgin Olive Oil,Pantry,2,9.99
+TXN-10173,2026-10-15 07:13,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10173,2026-10-15 07:13,Roma Tomatoes,Produce,1,2.79
+TXN-10173,2026-10-15 07:13,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10174,2026-10-01 11:18,Fresh Avocados,Produce,1,3.99
+TXN-10174,2026-10-01 11:18,Fresh Blueberries,Produce,1,4.49
+TXN-10174,2026-10-01 11:18,Organic Bananas,Produce,1,1.99
+TXN-10174,2026-10-01 11:18,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10175,2026-09-20 21:28,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10175,2026-09-20 21:28,Croissants (4-Pack),Bakery,2,5.49
+TXN-10175,2026-09-20 21:28,Fresh Avocados,Produce,1,3.99
+TXN-10175,2026-09-20 21:28,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10176,2026-10-25 16:21,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10176,2026-10-25 16:21,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10176,2026-10-25 16:21,Roma Tomatoes,Produce,1,2.79
+TXN-10177,2026-10-27 06:36,Matcha Green Tea,Beverages,1,8.99
+TXN-10177,2026-10-27 06:36,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10177,2026-10-27 06:36,Organic Bananas,Produce,1,1.99
+TXN-10177,2026-10-27 06:36,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10178,2026-10-30 01:50,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10178,2026-10-30 01:50,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10178,2026-10-30 01:50,Roasted Almonds,Snacks,1,6.49
+TXN-10178,2026-10-30 01:50,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10179,2026-10-30 18:54,Fresh Blueberries,Produce,1,4.49
+TXN-10179,2026-10-30 18:54,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10179,2026-10-30 18:54,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10179,2026-10-30 18:54,Organic Bananas,Produce,1,1.99
+TXN-10180,2026-10-16 10:16,Fresh Blueberries,Produce,2,4.49
+TXN-10180,2026-10-16 10:16,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10180,2026-10-16 10:16,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10181,2026-10-10 01:00,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10181,2026-10-10 01:00,Grass-Fed Butter,Dairy & Eggs,3,4.99
+TXN-10182,2026-09-22 21:51,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10182,2026-09-22 21:51,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10183,2026-09-06 17:55,Croissants (4-Pack),Bakery,3,5.49
+TXN-10183,2026-09-06 17:55,Fresh Blueberries,Produce,2,4.49
+TXN-10183,2026-09-06 17:55,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10183,2026-09-06 17:55,Orange Juice,Beverages,3,4.79
+TXN-10183,2026-09-06 17:55,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10184,2026-09-12 21:26,Brioche Burger Buns,Bakery,1,4.49
+TXN-10184,2026-09-12 21:26,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10184,2026-09-12 21:26,Roasted Almonds,Snacks,2,6.49
+TXN-10184,2026-09-12 21:26,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10184,2026-09-12 21:26,Sparkling Mineral Water,Beverages,2,5.49
+TXN-10185,2026-10-04 22:29,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10185,2026-10-04 22:29,Corn Tortillas,Bakery,1,3.49
+TXN-10185,2026-10-04 22:29,Fresh Avocados,Produce,1,3.99
+TXN-10185,2026-10-04 22:29,Orange Juice,Beverages,1,4.79
+TXN-10185,2026-10-04 22:29,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10186,2026-09-27 03:46,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10186,2026-09-27 03:46,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10186,2026-09-27 03:46,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10186,2026-09-27 03:46,Roma Tomatoes,Produce,2,2.79
+TXN-10187,2026-09-15 17:22,Fresh Avocados,Produce,2,3.99
+TXN-10187,2026-09-15 17:22,Limes (Bag),Produce,2,2.99
+TXN-10187,2026-09-15 17:22,Salsa Verde,Pantry,1,3.99
+TXN-10187,2026-09-15 17:22,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10188,2026-09-08 20:18,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10188,2026-09-08 20:18,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10188,2026-09-08 20:18,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10188,2026-09-08 20:18,Roma Tomatoes,Produce,1,2.79
+TXN-10189,2026-09-02 01:51,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10189,2026-09-02 01:51,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10190,2026-09-29 20:46,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10190,2026-09-29 20:46,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10190,2026-09-29 20:46,Orange Juice,Beverages,1,4.79
+TXN-10191,2026-09-20 17:40,Matcha Green Tea,Beverages,2,8.99
+TXN-10191,2026-09-20 17:40,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10191,2026-09-20 17:40,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10192,2026-10-06 07:10,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10192,2026-10-06 07:10,Roma Tomatoes,Produce,1,2.79
+TXN-10193,2026-10-26 15:33,Croissants (4-Pack),Bakery,2,5.49
+TXN-10193,2026-10-26 15:33,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10194,2026-09-23 03:05,Fresh Blueberries,Produce,1,4.49
+TXN-10194,2026-09-23 03:05,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10194,2026-09-23 03:05,Organic Bananas,Produce,1,1.99
+TXN-10194,2026-09-23 03:05,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10194,2026-09-23 03:05,Roasted Almonds,Snacks,1,6.49
+TXN-10195,2026-10-14 05:11,Brioche Burger Buns,Bakery,1,4.49
+TXN-10195,2026-10-14 05:11,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10195,2026-10-14 05:11,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10195,2026-10-14 05:11,Limes (Bag),Produce,1,2.99
+TXN-10195,2026-10-14 05:11,Roma Tomatoes,Produce,1,2.79
+TXN-10195,2026-10-14 05:11,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10195,2026-10-14 05:11,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10196,2026-09-15 11:40,Brioche Burger Buns,Bakery,1,4.49
+TXN-10196,2026-09-15 11:40,Fresh Blueberries,Produce,1,4.49
+TXN-10196,2026-09-15 11:40,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10196,2026-09-15 11:40,Organic Bananas,Produce,1,1.99
+TXN-10196,2026-09-15 11:40,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10197,2026-10-31 05:47,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10197,2026-10-31 05:47,Baby Spinach,Produce,2,3.49
+TXN-10197,2026-10-31 05:47,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10197,2026-10-31 05:47,Fresh Avocados,Produce,1,3.99
+TXN-10197,2026-10-31 05:47,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10198,2026-09-04 00:22,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10198,2026-09-04 00:22,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10198,2026-09-04 00:22,Fresh Basil,Produce,1,2.49
+TXN-10198,2026-09-04 00:22,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10198,2026-09-04 00:22,Roma Tomatoes,Produce,1,2.79
+TXN-10199,2026-10-23 13:58,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10199,2026-10-23 13:58,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10199,2026-10-23 13:58,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10200,2026-09-15 00:06,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10200,2026-09-15 00:06,Baby Spinach,Produce,1,3.49
+TXN-10200,2026-09-15 00:06,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10201,2026-10-05 06:39,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10201,2026-10-05 06:39,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10201,2026-10-05 06:39,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10201,2026-10-05 06:39,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10201,2026-10-05 06:39,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10202,2026-09-29 00:09,Baby Spinach,Produce,1,3.49
+TXN-10202,2026-09-29 00:09,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10202,2026-09-29 00:09,Roma Tomatoes,Produce,1,2.79
+TXN-10203,2026-10-02 21:01,Matcha Green Tea,Beverages,1,8.99
+TXN-10203,2026-10-02 21:01,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10203,2026-10-02 21:01,Raw Wildflower Honey,Pantry,3,7.49
+TXN-10204,2026-10-09 13:21,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10204,2026-10-09 13:21,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10204,2026-10-09 13:21,Organic Bananas,Produce,1,1.99
+TXN-10204,2026-10-09 13:21,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10205,2026-10-07 05:43,Artisan Sourdough Bread,Bakery,3,5.99
+TXN-10205,2026-10-07 05:43,Brioche Burger Buns,Bakery,1,4.49
+TXN-10205,2026-10-07 05:43,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10205,2026-10-07 05:43,Fresh Blueberries,Produce,1,4.49
+TXN-10205,2026-10-07 05:43,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10205,2026-10-07 05:43,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10206,2026-09-29 22:15,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10206,2026-09-29 22:15,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10206,2026-09-29 22:15,Fresh Avocados,Produce,1,3.99
+TXN-10206,2026-09-29 22:15,Fresh Basil,Produce,1,2.49
+TXN-10206,2026-09-29 22:15,Limes (Bag),Produce,1,2.99
+TXN-10206,2026-09-29 22:15,Salsa Verde,Pantry,3,3.99
+TXN-10206,2026-09-29 22:15,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10207,2026-10-08 03:39,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10207,2026-10-08 03:39,Croissants (4-Pack),Bakery,3,5.49
+TXN-10207,2026-10-08 03:39,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10207,2026-10-08 03:39,Orange Juice,Beverages,2,4.79
+TXN-10208,2026-10-05 05:25,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10208,2026-10-05 05:25,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10209,2026-10-30 03:25,Fresh Avocados,Produce,2,3.99
+TXN-10209,2026-10-30 03:25,Salsa Verde,Pantry,1,3.99
+TXN-10209,2026-10-30 03:25,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10210,2026-10-16 12:03,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10210,2026-10-16 12:03,Croissants (4-Pack),Bakery,1,5.49
+TXN-10210,2026-10-16 12:03,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10210,2026-10-16 12:03,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10210,2026-10-16 12:03,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10210,2026-10-16 12:03,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10211,2026-10-28 18:09,Brioche Burger Buns,Bakery,1,4.49
+TXN-10211,2026-10-28 18:09,Roma Tomatoes,Produce,1,2.79
+TXN-10211,2026-10-28 18:09,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10211,2026-10-28 18:09,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10212,2026-09-21 06:42,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10212,2026-09-21 06:42,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10213,2026-09-06 10:23,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10213,2026-09-06 10:23,Baby Spinach,Produce,1,3.49
+TXN-10214,2026-10-04 00:01,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10214,2026-10-04 00:01,Roasted Almonds,Snacks,1,6.49
+TXN-10215,2026-10-15 23:37,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10215,2026-10-15 23:37,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10215,2026-10-15 23:37,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10215,2026-10-15 23:37,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10215,2026-10-15 23:37,Orange Juice,Beverages,1,4.79
+TXN-10215,2026-10-15 23:37,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10216,2026-09-11 10:33,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10216,2026-09-11 10:33,Croissants (4-Pack),Bakery,1,5.49
+TXN-10217,2026-09-15 16:19,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10217,2026-09-15 16:19,Salsa Verde,Pantry,1,3.99
+TXN-10217,2026-09-15 16:19,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10217,2026-09-15 16:19,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10217,2026-09-15 16:19,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10218,2026-10-22 23:56,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10218,2026-10-22 23:56,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10218,2026-10-22 23:56,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10219,2026-10-29 06:01,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10219,2026-10-29 06:01,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10219,2026-10-29 06:01,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10219,2026-10-29 06:01,Roasted Almonds,Snacks,1,6.49
+TXN-10220,2026-09-01 11:02,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10220,2026-09-01 11:02,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10220,2026-09-01 11:02,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10220,2026-09-01 11:02,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10220,2026-09-01 11:02,Roma Tomatoes,Produce,1,2.79
+TXN-10221,2026-10-12 10:06,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10221,2026-10-12 10:06,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10221,2026-10-12 10:06,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10221,2026-10-12 10:06,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10222,2026-10-27 04:46,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10222,2026-10-27 04:46,Dark Chocolate 70%,Snacks,3,4.29
+TXN-10222,2026-10-27 04:46,Roasted Almonds,Snacks,1,6.49
+TXN-10222,2026-10-27 04:46,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10223,2026-10-20 12:10,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10223,2026-10-20 12:10,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10223,2026-10-20 12:10,Fresh Basil,Produce,1,2.49
+TXN-10223,2026-10-20 12:10,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10224,2026-10-28 05:46,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10224,2026-10-28 05:46,Fresh Basil,Produce,1,2.49
+TXN-10224,2026-10-28 05:46,Matcha Green Tea,Beverages,1,8.99
+TXN-10224,2026-10-28 05:46,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10224,2026-10-28 05:46,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10224,2026-10-28 05:46,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10225,2026-10-11 22:03,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10225,2026-10-11 22:03,Brioche Burger Buns,Bakery,1,4.49
+TXN-10225,2026-10-11 22:03,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10225,2026-10-11 22:03,Organic Bananas,Produce,2,1.99
+TXN-10225,2026-10-11 22:03,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10226,2026-10-20 02:05,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10226,2026-10-20 02:05,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10226,2026-10-20 02:05,Sparkling Mineral Water,Beverages,2,5.49
+TXN-10227,2026-09-17 01:54,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10227,2026-09-17 01:54,Brioche Burger Buns,Bakery,1,4.49
+TXN-10227,2026-09-17 01:54,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10227,2026-09-17 01:54,Roma Tomatoes,Produce,1,2.79
+TXN-10227,2026-09-17 01:54,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10227,2026-09-17 01:54,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10228,2026-09-02 11:15,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10228,2026-09-02 11:15,Baby Spinach,Produce,2,3.49
+TXN-10228,2026-09-02 11:15,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10228,2026-09-02 11:15,Fresh Avocados,Produce,1,3.99
+TXN-10228,2026-09-02 11:15,Orange Juice,Beverages,1,4.79
+TXN-10229,2026-10-14 09:38,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10229,2026-10-14 09:38,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10229,2026-10-14 09:38,Fresh Basil,Produce,1,2.49
+TXN-10229,2026-10-14 09:38,Grass-Fed Butter,Dairy & Eggs,2,4.99
+TXN-10229,2026-10-14 09:38,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10229,2026-10-14 09:38,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10229,2026-10-14 09:38,Roasted Almonds,Snacks,3,6.49
+TXN-10230,2026-09-22 02:13,Matcha Green Tea,Beverages,1,8.99
+TXN-10230,2026-09-22 02:13,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10231,2026-10-18 08:33,Baby Spinach,Produce,2,3.49
+TXN-10231,2026-10-18 08:33,Croissants (4-Pack),Bakery,1,5.49
+TXN-10231,2026-10-18 08:33,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10231,2026-10-18 08:33,Fresh Avocados,Produce,2,3.99
+TXN-10231,2026-10-18 08:33,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10232,2026-09-26 06:45,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10232,2026-09-26 06:45,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10233,2026-09-17 12:11,Brioche Burger Buns,Bakery,1,4.49
+TXN-10233,2026-09-17 12:11,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10233,2026-09-17 12:11,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10234,2026-09-20 20:26,Croissants (4-Pack),Bakery,2,5.49
+TXN-10234,2026-09-20 20:26,Free-Range Eggs,Dairy & Eggs,3,5.29
+TXN-10234,2026-09-20 20:26,Orange Juice,Beverages,1,4.79
+TXN-10235,2026-10-14 11:55,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10235,2026-10-14 11:55,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10235,2026-10-14 11:55,Fresh Blueberries,Produce,2,4.49
+TXN-10235,2026-10-14 11:55,Roasted Almonds,Snacks,1,6.49
+TXN-10235,2026-10-14 11:55,Salsa Verde,Pantry,1,3.99
+TXN-10235,2026-10-14 11:55,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10236,2026-10-05 09:46,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10236,2026-10-05 09:46,Fresh Blueberries,Produce,1,4.49
+TXN-10236,2026-10-05 09:46,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10236,2026-10-05 09:46,Limes (Bag),Produce,2,2.99
+TXN-10236,2026-10-05 09:46,Organic Bananas,Produce,2,1.99
+TXN-10236,2026-10-05 09:46,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10236,2026-10-05 09:46,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10237,2026-09-14 01:55,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10237,2026-09-14 01:55,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10237,2026-09-14 01:55,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10238,2026-09-21 14:00,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10238,2026-09-21 14:00,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10239,2026-09-28 02:01,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10239,2026-09-28 02:01,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10239,2026-09-28 02:01,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10239,2026-09-28 02:01,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10239,2026-09-28 02:01,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10240,2026-09-25 01:27,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10240,2026-09-25 01:27,Matcha Green Tea,Beverages,1,8.99
+TXN-10240,2026-09-25 01:27,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10240,2026-09-25 01:27,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10241,2026-09-15 01:37,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10241,2026-09-15 01:37,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10241,2026-09-15 01:37,Croissants (4-Pack),Bakery,1,5.49
+TXN-10241,2026-09-15 01:37,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10242,2026-09-17 10:31,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10242,2026-09-17 10:31,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10242,2026-09-17 10:31,Fresh Basil,Produce,1,2.49
+TXN-10242,2026-09-17 10:31,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10243,2026-10-29 00:07,Corn Tortillas,Bakery,1,3.49
+TXN-10243,2026-10-29 00:07,Fresh Avocados,Produce,1,3.99
+TXN-10243,2026-10-29 00:07,Limes (Bag),Produce,1,2.99
+TXN-10243,2026-10-29 00:07,Salsa Verde,Pantry,1,3.99
+TXN-10243,2026-10-29 00:07,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10244,2026-10-02 16:29,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10244,2026-10-02 16:29,Artisan Penne Pasta,Pantry,3,2.99
+TXN-10244,2026-10-02 16:29,Fresh Basil,Produce,1,2.49
+TXN-10244,2026-10-02 16:29,Limes (Bag),Produce,2,2.99
+TXN-10244,2026-10-02 16:29,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10244,2026-10-02 16:29,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10245,2026-10-08 01:28,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10245,2026-10-08 01:28,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10245,2026-10-08 01:28,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10246,2026-10-29 15:03,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10246,2026-10-29 15:03,Fresh Basil,Produce,1,2.49
+TXN-10246,2026-10-29 15:03,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10247,2026-09-12 14:14,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10247,2026-09-12 14:14,Fresh Blueberries,Produce,1,4.49
+TXN-10247,2026-09-12 14:14,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10247,2026-09-12 14:14,Matcha Green Tea,Beverages,1,8.99
+TXN-10247,2026-09-12 14:14,Organic Bananas,Produce,1,1.99
+TXN-10247,2026-09-12 14:14,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10248,2026-09-19 10:12,Croissants (4-Pack),Bakery,1,5.49
+TXN-10248,2026-09-19 10:12,Matcha Green Tea,Beverages,2,8.99
+TXN-10249,2026-10-15 02:16,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10249,2026-10-15 02:16,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10250,2026-09-24 15:15,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10250,2026-09-24 15:15,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10250,2026-09-24 15:15,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10251,2026-09-05 12:29,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10251,2026-09-05 12:29,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10251,2026-09-05 12:29,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10252,2026-10-07 18:36,Brioche Burger Buns,Bakery,1,4.49
+TXN-10252,2026-10-07 18:36,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10253,2026-09-06 16:21,Roma Tomatoes,Produce,2,2.79
+TXN-10253,2026-09-06 16:21,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10254,2026-09-13 05:40,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10254,2026-09-13 05:40,Organic Bananas,Produce,1,1.99
+TXN-10254,2026-09-13 05:40,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10255,2026-10-23 19:57,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10255,2026-10-23 19:57,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10256,2026-10-29 17:25,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10256,2026-10-29 17:25,Extra Virgin Olive Oil,Pantry,2,9.99
+TXN-10256,2026-10-29 17:25,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10257,2026-10-01 11:06,Brioche Burger Buns,Bakery,2,4.49
+TXN-10257,2026-10-01 11:06,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10257,2026-10-01 11:06,Roma Tomatoes,Produce,1,2.79
+TXN-10257,2026-10-01 11:06,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10257,2026-10-01 11:06,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10257,2026-10-01 11:06,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10258,2026-10-08 21:01,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10258,2026-10-08 21:01,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10259,2026-09-21 15:13,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10259,2026-09-21 15:13,Croissants (4-Pack),Bakery,1,5.49
+TXN-10259,2026-09-21 15:13,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10259,2026-09-21 15:13,Orange Juice,Beverages,1,4.79
+TXN-10260,2026-10-29 00:30,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10260,2026-10-29 00:30,Brioche Burger Buns,Bakery,2,4.49
+TXN-10260,2026-10-29 00:30,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10260,2026-10-29 00:30,Roma Tomatoes,Produce,1,2.79
+TXN-10260,2026-10-29 00:30,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10260,2026-10-29 00:30,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10260,2026-10-29 00:30,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10261,2026-10-24 22:31,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10261,2026-10-24 22:31,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10261,2026-10-24 22:31,Grass-Fed Butter,Dairy & Eggs,2,4.99
+TXN-10262,2026-10-24 14:27,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10262,2026-10-24 14:27,Organic Bananas,Produce,1,1.99
+TXN-10262,2026-10-24 14:27,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10263,2026-09-30 15:19,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10263,2026-09-30 15:19,Organic Bananas,Produce,1,1.99
+TXN-10264,2026-10-17 23:22,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10264,2026-10-17 23:22,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10265,2026-10-02 18:33,Baby Spinach,Produce,1,3.49
+TXN-10265,2026-10-02 18:33,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10265,2026-10-02 18:33,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10265,2026-10-02 18:33,Roasted Almonds,Snacks,1,6.49
+TXN-10266,2026-10-09 18:58,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10266,2026-10-09 18:58,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10266,2026-10-09 18:58,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10266,2026-10-09 18:58,Baby Spinach,Produce,1,3.49
+TXN-10266,2026-10-09 18:58,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10266,2026-10-09 18:58,Fresh Avocados,Produce,1,3.99
+TXN-10267,2026-10-22 11:42,Croissants (4-Pack),Bakery,1,5.49
+TXN-10267,2026-10-22 11:42,Free-Range Eggs,Dairy & Eggs,3,5.29
+TXN-10267,2026-10-22 11:42,Orange Juice,Beverages,3,4.79
+TXN-10268,2026-09-29 19:15,Brioche Burger Buns,Bakery,1,4.49
+TXN-10268,2026-09-29 19:15,Salsa Verde,Pantry,1,3.99
+TXN-10268,2026-09-29 19:15,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10268,2026-09-29 19:15,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10269,2026-10-26 06:22,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10269,2026-10-26 06:22,Croissants (4-Pack),Bakery,1,5.49
+TXN-10269,2026-10-26 06:22,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10270,2026-10-05 16:15,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10270,2026-10-05 16:15,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10270,2026-10-05 16:15,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10270,2026-10-05 16:15,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10271,2026-09-28 18:07,Fresh Blueberries,Produce,1,4.49
+TXN-10271,2026-09-28 18:07,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10271,2026-09-28 18:07,Organic Bananas,Produce,1,1.99
+TXN-10271,2026-09-28 18:07,Roma Tomatoes,Produce,1,2.79
+TXN-10271,2026-09-28 18:07,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10272,2026-09-21 05:27,Brioche Burger Buns,Bakery,1,4.49
+TXN-10272,2026-09-21 05:27,Roma Tomatoes,Produce,1,2.79
+TXN-10272,2026-09-21 05:27,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10272,2026-09-21 05:27,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10273,2026-10-27 21:07,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10273,2026-10-27 21:07,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10273,2026-10-27 21:07,Fresh Avocados,Produce,1,3.99
+TXN-10273,2026-10-27 21:07,Limes (Bag),Produce,3,2.99
+TXN-10273,2026-10-27 21:07,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10274,2026-10-20 07:28,Fresh Blueberries,Produce,1,4.49
+TXN-10274,2026-10-20 07:28,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10274,2026-10-20 07:28,Organic Bananas,Produce,2,1.99
+TXN-10274,2026-10-20 07:28,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10275,2026-10-10 23:02,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10275,2026-10-10 23:02,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10275,2026-10-10 23:02,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10276,2026-10-23 16:16,Croissants (4-Pack),Bakery,1,5.49
+TXN-10276,2026-10-23 16:16,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10276,2026-10-23 16:16,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10277,2026-09-07 02:23,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10277,2026-09-07 02:23,Baby Spinach,Produce,2,3.49
+TXN-10277,2026-09-07 02:23,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10277,2026-09-07 02:23,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10277,2026-09-07 02:23,Fresh Avocados,Produce,1,3.99
+TXN-10278,2026-10-06 22:23,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10278,2026-10-06 22:23,Baby Spinach,Produce,1,3.49
+TXN-10278,2026-10-06 22:23,Fresh Avocados,Produce,1,3.99
+TXN-10278,2026-10-06 22:23,Organic Bananas,Produce,1,1.99
+TXN-10279,2026-10-07 05:08,Fresh Blueberries,Produce,1,4.49
+TXN-10279,2026-10-07 05:08,Matcha Green Tea,Beverages,2,8.99
+TXN-10279,2026-10-07 05:08,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10280,2026-09-17 20:25,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10280,2026-09-17 20:25,Fresh Blueberries,Produce,1,4.49
+TXN-10280,2026-09-17 20:25,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10280,2026-09-17 20:25,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10281,2026-10-01 11:00,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10281,2026-10-01 11:00,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10281,2026-10-01 11:00,Roma Tomatoes,Produce,1,2.79
+TXN-10282,2026-09-30 03:17,Brioche Burger Buns,Bakery,1,4.49
+TXN-10282,2026-09-30 03:17,Roma Tomatoes,Produce,1,2.79
+TXN-10282,2026-09-30 03:17,Salsa Verde,Pantry,1,3.99
+TXN-10282,2026-09-30 03:17,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10283,2026-09-29 03:33,Fresh Blueberries,Produce,1,4.49
+TXN-10283,2026-09-29 03:33,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10283,2026-09-29 03:33,Organic Bananas,Produce,2,1.99
+TXN-10283,2026-09-29 03:33,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10284,2026-10-24 07:24,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10284,2026-10-24 07:24,Baby Spinach,Produce,2,3.49
+TXN-10284,2026-10-24 07:24,Matcha Green Tea,Beverages,1,8.99
+TXN-10284,2026-10-24 07:24,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10284,2026-10-24 07:24,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10285,2026-10-04 11:07,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10285,2026-10-04 11:07,Greek Yogurt,Dairy & Eggs,3,5.49
+TXN-10285,2026-10-04 11:07,Organic Bananas,Produce,1,1.99
+TXN-10286,2026-09-14 15:37,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10286,2026-09-14 15:37,Baby Spinach,Produce,1,3.49
+TXN-10286,2026-09-14 15:37,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10286,2026-09-14 15:37,Fresh Avocados,Produce,3,3.99
+TXN-10286,2026-09-14 15:37,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10286,2026-09-14 15:37,Limes (Bag),Produce,1,2.99
+TXN-10287,2026-10-18 19:12,Matcha Green Tea,Beverages,1,8.99
+TXN-10287,2026-10-18 19:12,Oat Milk,Dairy & Eggs,2,4.29
+TXN-10287,2026-10-18 19:12,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10287,2026-10-18 19:12,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10288,2026-09-21 15:10,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10288,2026-09-21 15:10,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10288,2026-09-21 15:10,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10288,2026-09-21 15:10,Organic Bananas,Produce,1,1.99
+TXN-10288,2026-09-21 15:10,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10289,2026-09-12 02:44,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10289,2026-09-12 02:44,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10289,2026-09-12 02:44,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10290,2026-09-12 23:37,Fresh Blueberries,Produce,1,4.49
+TXN-10290,2026-09-12 23:37,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10290,2026-09-12 23:37,Organic Bananas,Produce,1,1.99
+TXN-10290,2026-09-12 23:37,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10290,2026-09-12 23:37,Sharp Cheddar Cheese,Dairy & Eggs,3,4.79
+TXN-10291,2026-09-21 01:24,Limes (Bag),Produce,1,2.99
+TXN-10291,2026-09-21 01:24,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10292,2026-09-16 14:38,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10292,2026-09-16 14:38,Matcha Green Tea,Beverages,2,8.99
+TXN-10292,2026-09-16 14:38,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10292,2026-09-16 14:38,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10293,2026-09-14 22:58,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10293,2026-09-14 22:58,Limes (Bag),Produce,1,2.99
+TXN-10293,2026-09-14 22:58,Matcha Green Tea,Beverages,2,8.99
+TXN-10293,2026-09-14 22:58,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10294,2026-10-30 10:31,Fresh Avocados,Produce,2,3.99
+TXN-10294,2026-10-30 10:31,Limes (Bag),Produce,2,2.99
+TXN-10294,2026-10-30 10:31,Salsa Verde,Pantry,1,3.99
+TXN-10295,2026-09-10 05:42,Corn Tortillas,Bakery,2,3.49
+TXN-10295,2026-09-10 05:42,Fresh Avocados,Produce,1,3.99
+TXN-10295,2026-09-10 05:42,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10295,2026-09-10 05:42,Salsa Verde,Pantry,1,3.99
+TXN-10295,2026-09-10 05:42,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10296,2026-09-20 00:59,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10296,2026-09-20 00:59,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10296,2026-09-20 00:59,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10297,2026-10-07 12:30,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10297,2026-10-07 12:30,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10297,2026-10-07 12:30,Fresh Avocados,Produce,1,3.99
+TXN-10298,2026-09-12 04:23,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10298,2026-09-12 04:23,Baby Spinach,Produce,1,3.49
+TXN-10298,2026-09-12 04:23,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10298,2026-09-12 04:23,Fresh Avocados,Produce,3,3.99
+TXN-10299,2026-09-01 19:48,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10299,2026-09-01 19:48,Baby Spinach,Produce,1,3.49
+TXN-10299,2026-09-01 19:48,Fresh Avocados,Produce,1,3.99
+TXN-10299,2026-09-01 19:48,Greek Yogurt,Dairy & Eggs,3,5.49
+TXN-10300,2026-09-17 07:08,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10300,2026-09-17 07:08,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10300,2026-09-17 07:08,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10300,2026-09-17 07:08,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10301,2026-09-04 15:01,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10301,2026-09-04 15:01,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10301,2026-09-04 15:01,Oat Milk,Dairy & Eggs,2,4.29
+TXN-10301,2026-09-04 15:01,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10301,2026-09-04 15:01,Roma Tomatoes,Produce,1,2.79
+TXN-10302,2026-10-22 05:39,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10302,2026-10-22 05:39,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10303,2026-09-01 18:24,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10303,2026-09-01 18:24,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10303,2026-09-01 18:24,Brioche Burger Buns,Bakery,1,4.49
+TXN-10303,2026-09-01 18:24,Fresh Basil,Produce,1,2.49
+TXN-10303,2026-09-01 18:24,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10304,2026-10-02 06:15,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10304,2026-10-02 06:15,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10304,2026-10-02 06:15,Brioche Burger Buns,Bakery,1,4.49
+TXN-10304,2026-10-02 06:15,Croissants (4-Pack),Bakery,1,5.49
+TXN-10304,2026-10-02 06:15,Roma Tomatoes,Produce,1,2.79
+TXN-10304,2026-10-02 06:15,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10304,2026-10-02 06:15,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10305,2026-10-02 11:20,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10305,2026-10-02 11:20,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10305,2026-10-02 11:20,Roma Tomatoes,Produce,1,2.79
+TXN-10306,2026-10-27 15:35,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10306,2026-10-27 15:35,Extra Virgin Olive Oil,Pantry,3,9.99
+TXN-10306,2026-10-27 15:35,Matcha Green Tea,Beverages,2,8.99
+TXN-10306,2026-10-27 15:35,Roma Tomatoes,Produce,1,2.79
+TXN-10307,2026-09-30 01:17,Brioche Burger Buns,Bakery,1,4.49
+TXN-10307,2026-09-30 01:17,Organic Bananas,Produce,2,1.99
+TXN-10308,2026-10-14 21:09,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10308,2026-10-14 21:09,Roasted Almonds,Snacks,1,6.49
+TXN-10309,2026-09-02 10:04,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10309,2026-09-02 10:04,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10309,2026-09-02 10:04,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10310,2026-10-27 03:33,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10310,2026-10-27 03:33,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10310,2026-10-27 03:33,Roma Tomatoes,Produce,3,2.79
+TXN-10310,2026-10-27 03:33,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10311,2026-09-10 10:25,Roma Tomatoes,Produce,1,2.79
+TXN-10311,2026-09-10 10:25,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10312,2026-10-28 17:55,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10312,2026-10-28 17:55,Organic Bananas,Produce,2,1.99
+TXN-10312,2026-10-28 17:55,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10313,2026-10-28 16:12,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10313,2026-10-28 16:12,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10313,2026-10-28 16:12,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10313,2026-10-28 16:12,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10314,2026-10-30 11:54,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10314,2026-10-30 11:54,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10315,2026-09-27 10:10,Limes (Bag),Produce,1,2.99
+TXN-10315,2026-09-27 10:10,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10316,2026-09-29 21:03,Aged Parmesan Cheese,Dairy & Eggs,3,6.99
+TXN-10316,2026-09-29 21:03,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10316,2026-09-29 21:03,Fresh Basil,Produce,1,2.49
+TXN-10316,2026-09-29 21:03,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10317,2026-09-22 16:48,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10317,2026-09-22 16:48,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10317,2026-09-22 16:48,Roma Tomatoes,Produce,3,2.79
+TXN-10317,2026-09-22 16:48,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10318,2026-10-27 14:30,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10318,2026-10-27 14:30,Corn Tortillas,Bakery,1,3.49
+TXN-10318,2026-10-27 14:30,Croissants (4-Pack),Bakery,1,5.49
+TXN-10318,2026-10-27 14:30,Salsa Verde,Pantry,3,3.99
+TXN-10318,2026-10-27 14:30,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10319,2026-09-26 03:20,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10319,2026-09-26 03:20,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10319,2026-09-26 03:20,Organic Bananas,Produce,1,1.99
+TXN-10319,2026-09-26 03:20,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10320,2026-09-09 11:53,Corn Tortillas,Bakery,1,3.49
+TXN-10320,2026-09-09 11:53,Croissants (4-Pack),Bakery,2,5.49
+TXN-10320,2026-09-09 11:53,Fresh Avocados,Produce,3,3.99
+TXN-10320,2026-09-09 11:53,Limes (Bag),Produce,1,2.99
+TXN-10320,2026-09-09 11:53,Salsa Verde,Pantry,1,3.99
+TXN-10321,2026-10-10 12:33,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10321,2026-10-10 12:33,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10321,2026-10-10 12:33,Fresh Avocados,Produce,2,3.99
+TXN-10322,2026-09-21 10:08,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10322,2026-09-21 10:08,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10322,2026-09-21 10:08,Croissants (4-Pack),Bakery,1,5.49
+TXN-10322,2026-09-21 10:08,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10323,2026-09-11 09:19,Matcha Green Tea,Beverages,1,8.99
+TXN-10323,2026-09-11 09:19,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10323,2026-09-11 09:19,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10323,2026-09-11 09:19,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10323,2026-09-11 09:19,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10324,2026-09-21 02:42,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10325,2026-09-14 15:23,Artisan Sourdough Bread,Bakery,3,5.99
+TXN-10325,2026-09-14 15:23,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10325,2026-09-14 15:23,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10325,2026-09-14 15:23,Organic Whole Milk,Dairy & Eggs,3,4.49
+TXN-10325,2026-09-14 15:23,Salsa Verde,Pantry,1,3.99
+TXN-10326,2026-09-04 09:27,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10326,2026-09-04 09:27,Croissants (4-Pack),Bakery,1,5.49
+TXN-10326,2026-09-04 09:27,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10326,2026-09-04 09:27,Matcha Green Tea,Beverages,1,8.99
+TXN-10326,2026-09-04 09:27,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10326,2026-09-04 09:27,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10327,2026-09-11 14:56,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10327,2026-09-11 14:56,Fresh Basil,Produce,1,2.49
+TXN-10327,2026-09-11 14:56,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10328,2026-10-14 14:29,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10328,2026-10-14 14:29,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10328,2026-10-14 14:29,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10329,2026-10-20 03:55,Baby Spinach,Produce,1,3.49
+TXN-10329,2026-10-20 03:55,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10329,2026-10-20 03:55,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10330,2026-09-04 22:30,Fresh Blueberries,Produce,1,4.49
+TXN-10330,2026-09-04 22:30,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10330,2026-09-04 22:30,Organic Bananas,Produce,1,1.99
+TXN-10330,2026-09-04 22:30,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10330,2026-09-04 22:30,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10331,2026-10-29 10:02,Greek Yogurt,Dairy & Eggs,3,5.49
+TXN-10331,2026-10-29 10:02,Organic Bananas,Produce,2,1.99
+TXN-10331,2026-10-29 10:02,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10331,2026-10-29 10:02,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10332,2026-10-21 12:56,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10332,2026-10-21 12:56,Croissants (4-Pack),Bakery,1,5.49
+TXN-10332,2026-10-21 12:56,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10332,2026-10-21 12:56,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10333,2026-09-04 05:45,Fresh Blueberries,Produce,2,4.49
+TXN-10333,2026-09-04 05:45,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10333,2026-09-04 05:45,Organic Bananas,Produce,1,1.99
+TXN-10333,2026-09-04 05:45,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10334,2026-09-08 14:55,Corn Tortillas,Bakery,2,3.49
+TXN-10334,2026-09-08 14:55,Fresh Avocados,Produce,1,3.99
+TXN-10334,2026-09-08 14:55,Limes (Bag),Produce,1,2.99
+TXN-10335,2026-09-07 18:00,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10335,2026-09-07 18:00,Croissants (4-Pack),Bakery,1,5.49
+TXN-10335,2026-09-07 18:00,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10335,2026-09-07 18:00,Orange Juice,Beverages,2,4.79
+TXN-10335,2026-09-07 18:00,Roma Tomatoes,Produce,1,2.79
+TXN-10336,2026-10-13 02:20,Corn Tortillas,Bakery,1,3.49
+TXN-10336,2026-10-13 02:20,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10336,2026-10-13 02:20,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10337,2026-09-30 21:28,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10337,2026-09-30 21:28,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10337,2026-09-30 21:28,Orange Juice,Beverages,1,4.79
+TXN-10337,2026-09-30 21:28,Roasted Almonds,Snacks,3,6.49
+TXN-10338,2026-10-25 13:42,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10338,2026-10-25 13:42,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10338,2026-10-25 13:42,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10339,2026-09-25 11:07,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10339,2026-09-25 11:07,Extra Virgin Olive Oil,Pantry,2,9.99
+TXN-10339,2026-09-25 11:07,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10340,2026-10-23 19:02,Croissants (4-Pack),Bakery,2,5.49
+TXN-10340,2026-10-23 19:02,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10340,2026-10-23 19:02,Orange Juice,Beverages,2,4.79
+TXN-10341,2026-10-10 21:00,Corn Tortillas,Bakery,1,3.49
+TXN-10341,2026-10-10 21:00,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10341,2026-10-10 21:00,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10341,2026-10-10 21:00,Limes (Bag),Produce,1,2.99
+TXN-10341,2026-10-10 21:00,Roasted Almonds,Snacks,1,6.49
+TXN-10341,2026-10-10 21:00,Salsa Verde,Pantry,1,3.99
+TXN-10341,2026-10-10 21:00,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10342,2026-10-17 06:50,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10342,2026-10-17 06:50,Grass-Fed Butter,Dairy & Eggs,2,4.99
+TXN-10342,2026-10-17 06:50,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10342,2026-10-17 06:50,Roma Tomatoes,Produce,1,2.79
+TXN-10343,2026-10-22 06:03,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10343,2026-10-22 06:03,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10343,2026-10-22 06:03,Croissants (4-Pack),Bakery,1,5.49
+TXN-10343,2026-10-22 06:03,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10343,2026-10-22 06:03,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10344,2026-09-18 16:22,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10344,2026-09-18 16:22,Extra Virgin Olive Oil,Pantry,2,9.99
+TXN-10344,2026-09-18 16:22,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10344,2026-09-18 16:22,Roma Tomatoes,Produce,1,2.79
+TXN-10344,2026-09-18 16:22,Salsa Verde,Pantry,2,3.99
+TXN-10345,2026-09-09 03:42,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10346,2026-09-11 11:20,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10346,2026-09-11 11:20,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10346,2026-09-11 11:20,Fresh Basil,Produce,1,2.49
+TXN-10346,2026-09-11 11:20,Roma Tomatoes,Produce,1,2.79
+TXN-10346,2026-09-11 11:20,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10347,2026-10-19 07:03,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10347,2026-10-19 07:03,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10347,2026-10-19 07:03,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10347,2026-10-19 07:03,Orange Juice,Beverages,1,4.79
+TXN-10347,2026-10-19 07:03,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10348,2026-10-30 10:54,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10348,2026-10-30 10:54,Roma Tomatoes,Produce,1,2.79
+TXN-10349,2026-10-13 00:44,Fresh Blueberries,Produce,1,4.49
+TXN-10349,2026-10-13 00:44,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10349,2026-10-13 00:44,Organic Bananas,Produce,3,1.99
+TXN-10349,2026-10-13 00:44,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10349,2026-10-13 00:44,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10350,2026-10-28 07:18,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10351,2026-10-07 02:26,Orange Juice,Beverages,1,4.79
+TXN-10351,2026-10-07 02:26,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10351,2026-10-07 02:26,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10352,2026-10-12 05:28,Fresh Blueberries,Produce,1,4.49
+TXN-10352,2026-10-12 05:28,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10352,2026-10-12 05:28,Raw Wildflower Honey,Pantry,3,7.49
+TXN-10353,2026-09-14 13:20,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10353,2026-09-14 13:20,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10353,2026-09-14 13:20,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10353,2026-09-14 13:20,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10354,2026-10-08 18:38,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10354,2026-10-08 18:38,Artisan Penne Pasta,Pantry,3,2.99
+TXN-10354,2026-10-08 18:38,Fresh Basil,Produce,1,2.49
+TXN-10355,2026-10-26 11:12,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10355,2026-10-26 11:12,Fresh Blueberries,Produce,1,4.49
+TXN-10355,2026-10-26 11:12,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10355,2026-10-26 11:12,Organic Bananas,Produce,2,1.99
+TXN-10355,2026-10-26 11:12,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10356,2026-09-13 20:39,Arabica Coffee Beans,Beverages,3,11.99
+TXN-10356,2026-09-13 20:39,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10357,2026-09-07 08:43,Croissants (4-Pack),Bakery,1,5.49
+TXN-10357,2026-09-07 08:43,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10357,2026-09-07 08:43,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10358,2026-10-05 23:11,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10358,2026-10-05 23:11,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10358,2026-10-05 23:11,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10359,2026-09-23 17:02,Fresh Blueberries,Produce,1,4.49
+TXN-10359,2026-09-23 17:02,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10359,2026-09-23 17:02,Organic Bananas,Produce,2,1.99
+TXN-10359,2026-09-23 17:02,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10360,2026-09-27 08:50,Corn Tortillas,Bakery,1,3.49
+TXN-10360,2026-09-27 08:50,Fresh Avocados,Produce,2,3.99
+TXN-10360,2026-09-27 08:50,Limes (Bag),Produce,2,2.99
+TXN-10360,2026-09-27 08:50,Salsa Verde,Pantry,1,3.99
+TXN-10360,2026-09-27 08:50,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10361,2026-10-08 23:41,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10361,2026-10-08 23:41,Extra Virgin Olive Oil,Pantry,2,9.99
+TXN-10361,2026-10-08 23:41,Grass-Fed Butter,Dairy & Eggs,2,4.99
+TXN-10362,2026-09-12 14:08,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10362,2026-09-12 14:08,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10362,2026-09-12 14:08,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10362,2026-09-12 14:08,Matcha Green Tea,Beverages,1,8.99
+TXN-10362,2026-09-12 14:08,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10362,2026-09-12 14:08,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10363,2026-09-17 14:59,Baby Spinach,Produce,1,3.49
+TXN-10363,2026-09-17 14:59,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10363,2026-09-17 14:59,Fresh Avocados,Produce,1,3.99
+TXN-10363,2026-09-17 14:59,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10364,2026-10-16 17:33,Fresh Blueberries,Produce,1,4.49
+TXN-10364,2026-10-16 17:33,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10364,2026-10-16 17:33,Organic Bananas,Produce,1,1.99
+TXN-10364,2026-10-16 17:33,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10365,2026-10-22 02:14,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10365,2026-10-22 02:14,Croissants (4-Pack),Bakery,3,5.49
+TXN-10365,2026-10-22 02:14,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10365,2026-10-22 02:14,Orange Juice,Beverages,1,4.79
+TXN-10365,2026-10-22 02:14,Roasted Almonds,Snacks,1,6.49
+TXN-10366,2026-10-25 11:58,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10366,2026-10-25 11:58,Limes (Bag),Produce,2,2.99
+TXN-10366,2026-10-25 11:58,Organic Bananas,Produce,1,1.99
+TXN-10366,2026-10-25 11:58,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10366,2026-10-25 11:58,Salsa Verde,Pantry,1,3.99
+TXN-10367,2026-09-26 07:43,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10367,2026-09-26 07:43,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10367,2026-09-26 07:43,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10367,2026-09-26 07:43,Roma Tomatoes,Produce,1,2.79
+TXN-10368,2026-10-28 01:44,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10368,2026-10-28 01:44,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10368,2026-10-28 01:44,Raw Wildflower Honey,Pantry,3,7.49
+TXN-10368,2026-10-28 01:44,Roma Tomatoes,Produce,1,2.79
+TXN-10369,2026-09-03 12:38,Corn Tortillas,Bakery,1,3.49
+TXN-10369,2026-09-03 12:38,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10369,2026-09-03 12:38,Limes (Bag),Produce,1,2.99
+TXN-10369,2026-09-03 12:38,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10369,2026-09-03 12:38,Salsa Verde,Pantry,1,3.99
+TXN-10369,2026-09-03 12:38,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10370,2026-10-23 03:04,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10370,2026-10-23 03:04,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10370,2026-10-23 03:04,Fresh Basil,Produce,1,2.49
+TXN-10370,2026-10-23 03:04,Matcha Green Tea,Beverages,2,8.99
+TXN-10370,2026-10-23 03:04,Oat Milk,Dairy & Eggs,2,4.29
+TXN-10370,2026-10-23 03:04,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10370,2026-10-23 03:04,Roasted Almonds,Snacks,1,6.49
+TXN-10371,2026-10-22 18:23,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10371,2026-10-22 18:23,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10371,2026-10-22 18:23,Sparkling Mineral Water,Beverages,3,5.49
+TXN-10372,2026-10-28 08:53,Fresh Blueberries,Produce,1,4.49
+TXN-10372,2026-10-28 08:53,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10372,2026-10-28 08:53,Organic Bananas,Produce,1,1.99
+TXN-10372,2026-10-28 08:53,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10373,2026-10-05 03:59,Corn Tortillas,Bakery,1,3.49
+TXN-10373,2026-10-05 03:59,Limes (Bag),Produce,1,2.99
+TXN-10373,2026-10-05 03:59,Salsa Verde,Pantry,1,3.99
+TXN-10374,2026-10-16 20:38,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10374,2026-10-16 20:38,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10374,2026-10-16 20:38,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10374,2026-10-16 20:38,Orange Juice,Beverages,1,4.79
+TXN-10374,2026-10-16 20:38,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10375,2026-10-25 10:29,Croissants (4-Pack),Bakery,2,5.49
+TXN-10375,2026-10-25 10:29,Orange Juice,Beverages,1,4.79
+TXN-10375,2026-10-25 10:29,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10376,2026-09-26 12:36,Fresh Blueberries,Produce,1,4.49
+TXN-10376,2026-09-26 12:36,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10376,2026-09-26 12:36,Orange Juice,Beverages,1,4.79
+TXN-10376,2026-09-26 12:36,Organic Bananas,Produce,1,1.99
+TXN-10376,2026-09-26 12:36,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10376,2026-09-26 12:36,Roma Tomatoes,Produce,1,2.79
+TXN-10377,2026-10-11 17:24,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10377,2026-10-11 17:24,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10377,2026-10-11 17:24,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10377,2026-10-11 17:24,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10378,2026-10-19 21:39,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10378,2026-10-19 21:39,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10378,2026-10-19 21:39,Fresh Blueberries,Produce,1,4.49
+TXN-10378,2026-10-19 21:39,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10379,2026-10-27 11:58,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10379,2026-10-27 11:58,Fresh Basil,Produce,1,2.49
+TXN-10379,2026-10-27 11:58,Fresh Blueberries,Produce,1,4.49
+TXN-10379,2026-10-27 11:58,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10380,2026-09-27 00:51,Baby Spinach,Produce,2,3.49
+TXN-10380,2026-09-27 00:51,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10380,2026-09-27 00:51,Fresh Avocados,Produce,1,3.99
+TXN-10381,2026-10-08 23:25,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10381,2026-10-08 23:25,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10381,2026-10-08 23:25,Fresh Basil,Produce,1,2.49
+TXN-10381,2026-10-08 23:25,Roma Tomatoes,Produce,1,2.79
+TXN-10381,2026-10-08 23:25,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10381,2026-10-08 23:25,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10382,2026-10-25 14:23,Croissants (4-Pack),Bakery,2,5.49
+TXN-10382,2026-10-25 14:23,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10382,2026-10-25 14:23,Fresh Avocados,Produce,1,3.99
+TXN-10382,2026-10-25 14:23,Limes (Bag),Produce,1,2.99
+TXN-10382,2026-10-25 14:23,Orange Juice,Beverages,1,4.79
+TXN-10382,2026-10-25 14:23,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10383,2026-10-19 16:47,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10383,2026-10-19 16:47,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10383,2026-10-19 16:47,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10383,2026-10-19 16:47,Roasted Almonds,Snacks,2,6.49
+TXN-10383,2026-10-19 16:47,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10384,2026-09-07 00:35,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10384,2026-09-07 00:35,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10384,2026-09-07 00:35,Roma Tomatoes,Produce,1,2.79
+TXN-10385,2026-10-07 05:32,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10385,2026-10-07 05:32,Matcha Green Tea,Beverages,3,8.99
+TXN-10385,2026-10-07 05:32,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10385,2026-10-07 05:32,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10385,2026-10-07 05:32,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10386,2026-09-02 18:33,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10386,2026-09-02 18:33,Baby Spinach,Produce,2,3.49
+TXN-10386,2026-09-02 18:33,Fresh Basil,Produce,1,2.49
+TXN-10386,2026-09-02 18:33,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10387,2026-10-10 00:10,Matcha Green Tea,Beverages,1,8.99
+TXN-10387,2026-10-10 00:10,Raw Wildflower Honey,Pantry,3,7.49
+TXN-10387,2026-10-10 00:10,Roasted Almonds,Snacks,1,6.49
+TXN-10388,2026-10-04 21:25,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10388,2026-10-04 21:25,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10388,2026-10-04 21:25,Fresh Blueberries,Produce,1,4.49
+TXN-10388,2026-10-04 21:25,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10388,2026-10-04 21:25,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10389,2026-09-08 10:49,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10389,2026-09-08 10:49,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10389,2026-09-08 10:49,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10389,2026-09-08 10:49,Sea Salt Kettle Chips,Snacks,3,3.79
+TXN-10389,2026-09-08 10:49,Sparkling Mineral Water,Beverages,2,5.49
+TXN-10390,2026-09-27 16:02,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10390,2026-09-27 16:02,Croissants (4-Pack),Bakery,1,5.49
+TXN-10390,2026-09-27 16:02,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10391,2026-09-27 21:35,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10391,2026-09-27 21:35,Baby Spinach,Produce,2,3.49
+TXN-10391,2026-09-27 21:35,Brioche Burger Buns,Bakery,1,4.49
+TXN-10391,2026-09-27 21:35,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10391,2026-09-27 21:35,Fresh Avocados,Produce,1,3.99
+TXN-10392,2026-10-25 04:59,Aged Parmesan Cheese,Dairy & Eggs,3,6.99
+TXN-10392,2026-10-25 04:59,Baby Spinach,Produce,1,3.49
+TXN-10392,2026-10-25 04:59,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10392,2026-10-25 04:59,Fresh Avocados,Produce,2,3.99
+TXN-10393,2026-10-08 22:20,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10393,2026-10-08 22:20,Baby Spinach,Produce,1,3.49
+TXN-10393,2026-10-08 22:20,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10393,2026-10-08 22:20,Fresh Avocados,Produce,1,3.99
+TXN-10394,2026-09-28 18:35,Baby Spinach,Produce,3,3.49
+TXN-10394,2026-09-28 18:35,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10394,2026-09-28 18:35,Limes (Bag),Produce,1,2.99
+TXN-10394,2026-09-28 18:35,Salsa Verde,Pantry,2,3.99
+TXN-10394,2026-09-28 18:35,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10395,2026-10-10 15:30,Matcha Green Tea,Beverages,1,8.99
+TXN-10395,2026-10-10 15:30,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10395,2026-10-10 15:30,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10396,2026-10-24 22:20,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10396,2026-10-24 22:20,Baby Spinach,Produce,1,3.49
+TXN-10396,2026-10-24 22:20,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10396,2026-10-24 22:20,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10396,2026-10-24 22:20,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10397,2026-10-27 17:20,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10397,2026-10-27 17:20,Grass-Fed Butter,Dairy & Eggs,2,4.99
+TXN-10398,2026-10-22 20:50,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10398,2026-10-22 20:50,Baby Spinach,Produce,2,3.49
+TXN-10398,2026-10-22 20:50,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10398,2026-10-22 20:50,Fresh Avocados,Produce,1,3.99
+TXN-10399,2026-09-30 18:44,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10399,2026-09-30 18:44,Fresh Basil,Produce,1,2.49
+TXN-10399,2026-09-30 18:44,Salsa Verde,Pantry,2,3.99
+TXN-10399,2026-09-30 18:44,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10400,2026-09-17 14:03,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10400,2026-09-17 14:03,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10400,2026-09-17 14:03,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10401,2026-09-07 23:32,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10401,2026-09-07 23:32,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10401,2026-09-07 23:32,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10401,2026-09-07 23:32,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10402,2026-10-06 23:07,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10402,2026-10-06 23:07,Organic Bananas,Produce,1,1.99
+TXN-10402,2026-10-06 23:07,Raw Wildflower Honey,Pantry,3,7.49
+TXN-10403,2026-10-15 05:20,Corn Tortillas,Bakery,2,3.49
+TXN-10403,2026-10-15 05:20,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10403,2026-10-15 05:20,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10403,2026-10-15 05:20,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10403,2026-10-15 05:20,Roasted Almonds,Snacks,1,6.49
+TXN-10403,2026-10-15 05:20,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10404,2026-10-06 20:26,Aged Parmesan Cheese,Dairy & Eggs,3,6.99
+TXN-10404,2026-10-06 20:26,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10404,2026-10-06 20:26,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10404,2026-10-06 20:26,Oat Milk,Dairy & Eggs,2,4.29
+TXN-10404,2026-10-06 20:26,Roasted Almonds,Snacks,1,6.49
+TXN-10405,2026-10-16 19:49,Fresh Blueberries,Produce,1,4.49
+TXN-10405,2026-10-16 19:49,Organic Bananas,Produce,1,1.99
+TXN-10405,2026-10-16 19:49,Roma Tomatoes,Produce,1,2.79
+TXN-10406,2026-10-20 04:23,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10406,2026-10-20 04:23,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10406,2026-10-20 04:23,Croissants (4-Pack),Bakery,1,5.49
+TXN-10406,2026-10-20 04:23,Roasted Almonds,Snacks,2,6.49
+TXN-10407,2026-10-12 20:48,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10407,2026-10-12 20:48,Orange Juice,Beverages,2,4.79
+TXN-10408,2026-10-07 22:27,Extra Virgin Olive Oil,Pantry,2,9.99
+TXN-10408,2026-10-07 22:27,Roma Tomatoes,Produce,1,2.79
+TXN-10409,2026-10-01 21:10,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10409,2026-10-01 21:10,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10409,2026-10-01 21:10,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10409,2026-10-01 21:10,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10409,2026-10-01 21:10,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10410,2026-09-08 16:35,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10410,2026-09-08 16:35,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10410,2026-09-08 16:35,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10410,2026-09-08 16:35,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10411,2026-09-17 05:33,Matcha Green Tea,Beverages,1,8.99
+TXN-10411,2026-09-17 05:33,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10411,2026-09-17 05:33,Raw Wildflower Honey,Pantry,3,7.49
+TXN-10411,2026-09-17 05:33,Salsa Verde,Pantry,3,3.99
+TXN-10412,2026-10-27 16:18,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10412,2026-10-27 16:18,Brioche Burger Buns,Bakery,2,4.49
+TXN-10412,2026-10-27 16:18,Extra Virgin Olive Oil,Pantry,2,9.99
+TXN-10412,2026-10-27 16:18,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10412,2026-10-27 16:18,Roma Tomatoes,Produce,1,2.79
+TXN-10413,2026-09-05 06:26,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10413,2026-09-05 06:26,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10413,2026-09-05 06:26,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10413,2026-09-05 06:26,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10414,2026-10-18 05:04,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10414,2026-10-18 05:04,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10414,2026-10-18 05:04,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10414,2026-10-18 05:04,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10414,2026-10-18 05:04,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10415,2026-10-15 10:27,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10415,2026-10-15 10:27,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10415,2026-10-15 10:27,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10415,2026-10-15 10:27,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10415,2026-10-15 10:27,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10416,2026-09-26 21:14,Croissants (4-Pack),Bakery,1,5.49
+TXN-10416,2026-09-26 21:14,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10416,2026-09-26 21:14,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10417,2026-10-08 19:36,Croissants (4-Pack),Bakery,1,5.49
+TXN-10417,2026-10-08 19:36,Orange Juice,Beverages,1,4.79
+TXN-10418,2026-10-01 03:14,Fresh Avocados,Produce,1,3.99
+TXN-10419,2026-10-14 04:24,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10419,2026-10-14 04:24,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10419,2026-10-14 04:24,Salsa Verde,Pantry,1,3.99
+TXN-10419,2026-10-14 04:24,Sea Salt Kettle Chips,Snacks,3,3.79
+TXN-10419,2026-10-14 04:24,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10420,2026-09-28 06:24,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10420,2026-09-28 06:24,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10420,2026-09-28 06:24,Fresh Basil,Produce,1,2.49
+TXN-10420,2026-09-28 06:24,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10421,2026-10-05 01:26,Corn Tortillas,Bakery,1,3.49
+TXN-10421,2026-10-05 01:26,Limes (Bag),Produce,3,2.99
+TXN-10421,2026-10-05 01:26,Matcha Green Tea,Beverages,1,8.99
+TXN-10421,2026-10-05 01:26,Oat Milk,Dairy & Eggs,2,4.29
+TXN-10421,2026-10-05 01:26,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10422,2026-09-08 17:06,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10422,2026-09-08 17:06,Matcha Green Tea,Beverages,1,8.99
+TXN-10422,2026-09-08 17:06,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10423,2026-10-04 16:44,Arabica Coffee Beans,Beverages,3,11.99
+TXN-10423,2026-10-04 16:44,Croissants (4-Pack),Bakery,1,5.49
+TXN-10423,2026-10-04 16:44,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10423,2026-10-04 16:44,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10424,2026-10-03 10:45,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10424,2026-10-03 10:45,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10424,2026-10-03 10:45,Fresh Basil,Produce,1,2.49
+TXN-10424,2026-10-03 10:45,Roasted Almonds,Snacks,2,6.49
+TXN-10425,2026-09-27 22:42,Corn Tortillas,Bakery,3,3.49
+TXN-10425,2026-09-27 22:42,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10425,2026-09-27 22:42,Fresh Avocados,Produce,1,3.99
+TXN-10425,2026-09-27 22:42,Limes (Bag),Produce,1,2.99
+TXN-10425,2026-09-27 22:42,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10426,2026-09-15 01:01,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10426,2026-09-15 01:01,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10426,2026-09-15 01:01,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10426,2026-09-15 01:01,Roasted Almonds,Snacks,1,6.49
+TXN-10427,2026-09-22 11:46,Croissants (4-Pack),Bakery,1,5.49
+TXN-10427,2026-09-22 11:46,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10427,2026-09-22 11:46,Orange Juice,Beverages,1,4.79
+TXN-10428,2026-09-29 00:31,Fresh Blueberries,Produce,1,4.49
+TXN-10428,2026-09-29 00:31,Organic Bananas,Produce,1,1.99
+TXN-10429,2026-09-16 11:40,Matcha Green Tea,Beverages,1,8.99
+TXN-10429,2026-09-16 11:40,Oat Milk,Dairy & Eggs,3,4.29
+TXN-10429,2026-09-16 11:40,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10429,2026-09-16 11:40,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10430,2026-10-04 23:48,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10430,2026-10-04 23:48,Croissants (4-Pack),Bakery,1,5.49
+TXN-10430,2026-10-04 23:48,Fresh Blueberries,Produce,1,4.49
+TXN-10430,2026-10-04 23:48,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10430,2026-10-04 23:48,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10431,2026-09-01 17:37,Brioche Burger Buns,Bakery,2,4.49
+TXN-10431,2026-09-01 17:37,Roma Tomatoes,Produce,1,2.79
+TXN-10431,2026-09-01 17:37,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10431,2026-09-01 17:37,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10432,2026-09-04 23:48,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10432,2026-09-04 23:48,Croissants (4-Pack),Bakery,1,5.49
+TXN-10432,2026-09-04 23:48,Organic Bananas,Produce,1,1.99
+TXN-10432,2026-09-04 23:48,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10433,2026-09-26 15:23,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10433,2026-09-26 15:23,Croissants (4-Pack),Bakery,1,5.49
+TXN-10433,2026-09-26 15:23,Fresh Avocados,Produce,1,3.99
+TXN-10434,2026-10-07 12:43,Croissants (4-Pack),Bakery,1,5.49
+TXN-10434,2026-10-07 12:43,Organic Bananas,Produce,2,1.99
+TXN-10434,2026-10-07 12:43,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10434,2026-10-07 12:43,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10435,2026-10-11 14:54,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10435,2026-10-11 14:54,Orange Juice,Beverages,3,4.79
+TXN-10436,2026-10-19 03:47,Baby Spinach,Produce,1,3.49
+TXN-10436,2026-10-19 03:47,Brioche Burger Buns,Bakery,1,4.49
+TXN-10436,2026-10-19 03:47,Roma Tomatoes,Produce,2,2.79
+TXN-10436,2026-10-19 03:47,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10437,2026-10-06 02:14,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10437,2026-10-06 02:14,Artisan Penne Pasta,Pantry,3,2.99
+TXN-10437,2026-10-06 02:14,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10437,2026-10-06 02:14,Fresh Basil,Produce,1,2.49
+TXN-10437,2026-10-06 02:14,Fresh Blueberries,Produce,1,4.49
+TXN-10438,2026-09-27 12:42,Corn Tortillas,Bakery,1,3.49
+TXN-10438,2026-09-27 12:42,Fresh Avocados,Produce,1,3.99
+TXN-10438,2026-09-27 12:42,Limes (Bag),Produce,1,2.99
+TXN-10438,2026-09-27 12:42,Salsa Verde,Pantry,1,3.99
+TXN-10438,2026-09-27 12:42,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10439,2026-10-14 16:10,Orange Juice,Beverages,1,4.79
+TXN-10439,2026-10-14 16:10,Roma Tomatoes,Produce,1,2.79
+TXN-10439,2026-10-14 16:10,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10439,2026-10-14 16:10,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10440,2026-10-03 17:54,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10440,2026-10-03 17:54,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10440,2026-10-03 17:54,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10440,2026-10-03 17:54,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10441,2026-09-28 17:57,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10441,2026-09-28 17:57,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10441,2026-09-28 17:57,Fresh Basil,Produce,1,2.49
+TXN-10441,2026-09-28 17:57,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10442,2026-10-22 04:39,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10442,2026-10-22 04:39,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10443,2026-09-11 22:53,Croissants (4-Pack),Bakery,1,5.49
+TXN-10443,2026-09-11 22:53,Free-Range Eggs,Dairy & Eggs,3,5.29
+TXN-10444,2026-09-17 00:26,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10444,2026-09-17 00:26,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10445,2026-09-20 10:39,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10445,2026-09-20 10:39,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10445,2026-09-20 10:39,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10445,2026-09-20 10:39,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10446,2026-09-24 08:57,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10446,2026-09-24 08:57,Dark Chocolate 70%,Snacks,2,4.29
+TXN-10446,2026-09-24 08:57,Free-Range Eggs,Dairy & Eggs,3,5.29
+TXN-10446,2026-09-24 08:57,Grass-Fed Butter,Dairy & Eggs,3,4.99
+TXN-10446,2026-09-24 08:57,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10446,2026-09-24 08:57,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10447,2026-10-16 21:54,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10447,2026-10-16 21:54,Baby Spinach,Produce,1,3.49
+TXN-10447,2026-10-16 21:54,Free-Range Eggs,Dairy & Eggs,3,5.29
+TXN-10447,2026-10-16 21:54,Fresh Avocados,Produce,1,3.99
+TXN-10447,2026-10-16 21:54,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10448,2026-10-17 05:40,Croissants (4-Pack),Bakery,1,5.49
+TXN-10448,2026-10-17 05:40,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10448,2026-10-17 05:40,Orange Juice,Beverages,1,4.79
+TXN-10449,2026-09-20 20:20,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10449,2026-09-20 20:20,Fresh Blueberries,Produce,1,4.49
+TXN-10449,2026-09-20 20:20,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10449,2026-09-20 20:20,Organic Bananas,Produce,1,1.99
+TXN-10449,2026-09-20 20:20,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10450,2026-10-12 22:27,Matcha Green Tea,Beverages,2,8.99
+TXN-10450,2026-10-12 22:27,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10450,2026-10-12 22:27,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10451,2026-10-04 18:56,Croissants (4-Pack),Bakery,1,5.49
+TXN-10451,2026-10-04 18:56,Grass-Fed Butter,Dairy & Eggs,3,4.99
+TXN-10451,2026-10-04 18:56,Orange Juice,Beverages,2,4.79
+TXN-10451,2026-10-04 18:56,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10452,2026-09-16 16:49,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10452,2026-09-16 16:49,Fresh Avocados,Produce,1,3.99
+TXN-10452,2026-09-16 16:49,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10452,2026-09-16 16:49,Oat Milk,Dairy & Eggs,2,4.29
+TXN-10452,2026-09-16 16:49,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10453,2026-09-24 03:53,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10453,2026-09-24 03:53,Orange Juice,Beverages,1,4.79
+TXN-10453,2026-09-24 03:53,Organic Bananas,Produce,1,1.99
+TXN-10453,2026-09-24 03:53,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10454,2026-10-28 01:43,Arabica Coffee Beans,Beverages,3,11.99
+TXN-10454,2026-10-28 01:43,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10454,2026-10-28 01:43,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10454,2026-10-28 01:43,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10454,2026-10-28 01:43,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10454,2026-10-28 01:43,Roasted Almonds,Snacks,1,6.49
+TXN-10455,2026-10-05 14:22,Corn Tortillas,Bakery,1,3.49
+TXN-10455,2026-10-05 14:22,Fresh Avocados,Produce,1,3.99
+TXN-10455,2026-10-05 14:22,Limes (Bag),Produce,1,2.99
+TXN-10455,2026-10-05 14:22,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10455,2026-10-05 14:22,Salsa Verde,Pantry,1,3.99
+TXN-10456,2026-09-15 13:42,Corn Tortillas,Bakery,1,3.49
+TXN-10456,2026-09-15 13:42,Fresh Blueberries,Produce,1,4.49
+TXN-10456,2026-09-15 13:42,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10456,2026-09-15 13:42,Organic Bananas,Produce,2,1.99
+TXN-10457,2026-10-24 11:56,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10457,2026-10-24 11:56,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10457,2026-10-24 11:56,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10458,2026-09-07 07:20,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10458,2026-09-07 07:20,Croissants (4-Pack),Bakery,3,5.49
+TXN-10458,2026-09-07 07:20,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10458,2026-09-07 07:20,Orange Juice,Beverages,1,4.79
+TXN-10458,2026-09-07 07:20,Roasted Almonds,Snacks,1,6.49
+TXN-10459,2026-10-15 19:05,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10459,2026-10-15 19:05,Croissants (4-Pack),Bakery,2,5.49
+TXN-10459,2026-10-15 19:05,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10459,2026-10-15 19:05,Grass-Fed Butter,Dairy & Eggs,2,4.99
+TXN-10459,2026-10-15 19:05,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10460,2026-09-27 11:59,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10460,2026-09-27 11:59,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10460,2026-09-27 11:59,Fresh Basil,Produce,1,2.49
+TXN-10460,2026-09-27 11:59,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10460,2026-09-27 11:59,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10461,2026-10-30 15:33,Croissants (4-Pack),Bakery,1,5.49
+TXN-10461,2026-10-30 15:33,Extra Virgin Olive Oil,Pantry,2,9.99
+TXN-10461,2026-10-30 15:33,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10461,2026-10-30 15:33,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10461,2026-10-30 15:33,Orange Juice,Beverages,3,4.79
+TXN-10461,2026-10-30 15:33,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10461,2026-10-30 15:33,Roma Tomatoes,Produce,1,2.79
+TXN-10462,2026-10-29 09:49,Fresh Blueberries,Produce,2,4.49
+TXN-10462,2026-10-29 09:49,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10462,2026-10-29 09:49,Oat Milk,Dairy & Eggs,2,4.29
+TXN-10462,2026-10-29 09:49,Organic Bananas,Produce,1,1.99
+TXN-10462,2026-10-29 09:49,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10463,2026-09-07 04:59,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10463,2026-09-07 04:59,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10463,2026-09-07 04:59,Roasted Almonds,Snacks,1,6.49
+TXN-10464,2026-09-29 14:38,Corn Tortillas,Bakery,1,3.49
+TXN-10464,2026-09-29 14:38,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10464,2026-09-29 14:38,Fresh Avocados,Produce,1,3.99
+TXN-10464,2026-09-29 14:38,Limes (Bag),Produce,1,2.99
+TXN-10464,2026-09-29 14:38,Salsa Verde,Pantry,2,3.99
+TXN-10464,2026-09-29 14:38,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10465,2026-10-08 09:22,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10465,2026-10-08 09:22,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10466,2026-10-16 21:03,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10467,2026-09-12 11:22,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10467,2026-09-12 11:22,Fresh Avocados,Produce,3,3.99
+TXN-10467,2026-09-12 11:22,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10468,2026-09-24 11:47,Artisan Sourdough Bread,Bakery,3,5.99
+TXN-10468,2026-09-24 11:47,Croissants (4-Pack),Bakery,2,5.49
+TXN-10468,2026-09-24 11:47,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10468,2026-09-24 11:47,Fresh Avocados,Produce,1,3.99
+TXN-10468,2026-09-24 11:47,Orange Juice,Beverages,1,4.79
+TXN-10469,2026-09-29 09:27,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10469,2026-09-29 09:27,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10469,2026-09-29 09:27,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10470,2026-09-12 10:52,Croissants (4-Pack),Bakery,2,5.49
+TXN-10470,2026-09-12 10:52,Fresh Blueberries,Produce,1,4.49
+TXN-10470,2026-09-12 10:52,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10470,2026-09-12 10:52,Raw Wildflower Honey,Pantry,2,7.49
+TXN-10471,2026-10-11 06:55,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10471,2026-10-11 06:55,Croissants (4-Pack),Bakery,1,5.49
+TXN-10471,2026-10-11 06:55,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10471,2026-10-11 06:55,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10471,2026-10-11 06:55,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10472,2026-10-09 15:39,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10472,2026-10-09 15:39,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10472,2026-10-09 15:39,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10472,2026-10-09 15:39,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10473,2026-10-30 10:24,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10473,2026-10-30 10:24,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10473,2026-10-30 10:24,Baby Spinach,Produce,1,3.49
+TXN-10474,2026-10-04 19:17,Oat Milk,Dairy & Eggs,2,4.29
+TXN-10474,2026-10-04 19:17,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10475,2026-10-27 14:18,Corn Tortillas,Bakery,1,3.49
+TXN-10475,2026-10-27 14:18,Fresh Avocados,Produce,1,3.99
+TXN-10475,2026-10-27 14:18,Limes (Bag),Produce,1,2.99
+TXN-10475,2026-10-27 14:18,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10476,2026-09-18 16:30,Roma Tomatoes,Produce,1,2.79
+TXN-10476,2026-09-18 16:30,Sea Salt Kettle Chips,Snacks,3,3.79
+TXN-10476,2026-09-18 16:30,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10477,2026-09-18 13:55,Corn Tortillas,Bakery,1,3.49
+TXN-10477,2026-09-18 13:55,Fresh Avocados,Produce,1,3.99
+TXN-10477,2026-09-18 13:55,Limes (Bag),Produce,1,2.99
+TXN-10477,2026-09-18 13:55,Salsa Verde,Pantry,1,3.99
+TXN-10477,2026-09-18 13:55,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10478,2026-09-20 15:50,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10478,2026-09-20 15:50,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10478,2026-09-20 15:50,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10478,2026-09-20 15:50,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10479,2026-10-25 19:06,Dark Chocolate 70%,Snacks,3,4.29
+TXN-10479,2026-10-25 19:06,Orange Juice,Beverages,1,4.79
+TXN-10479,2026-10-25 19:06,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10480,2026-09-25 00:51,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10480,2026-09-25 00:51,Croissants (4-Pack),Bakery,3,5.49
+TXN-10480,2026-09-25 00:51,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10480,2026-09-25 00:51,Roma Tomatoes,Produce,3,2.79
+TXN-10480,2026-09-25 00:51,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10481,2026-10-04 03:58,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10481,2026-10-04 03:58,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10481,2026-10-04 03:58,Limes (Bag),Produce,3,2.99
+TXN-10482,2026-09-15 02:41,Fresh Basil,Produce,1,2.49
+TXN-10482,2026-09-15 02:41,Fresh Blueberries,Produce,3,4.49
+TXN-10482,2026-09-15 02:41,Organic Bananas,Produce,2,1.99
+TXN-10482,2026-09-15 02:41,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10483,2026-10-03 19:04,Brioche Burger Buns,Bakery,2,4.49
+TXN-10483,2026-10-03 19:04,Fresh Blueberries,Produce,2,4.49
+TXN-10483,2026-10-03 19:04,Roma Tomatoes,Produce,1,2.79
+TXN-10483,2026-10-03 19:04,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10483,2026-10-03 19:04,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10484,2026-09-01 17:15,Fresh Blueberries,Produce,3,4.49
+TXN-10484,2026-09-01 17:15,Greek Yogurt,Dairy & Eggs,1,5.49
+TXN-10484,2026-09-01 17:15,Organic Bananas,Produce,1,1.99
+TXN-10484,2026-09-01 17:15,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10484,2026-09-01 17:15,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10485,2026-09-30 19:01,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10485,2026-09-30 19:01,Croissants (4-Pack),Bakery,1,5.49
+TXN-10486,2026-10-27 23:49,Brioche Burger Buns,Bakery,2,4.49
+TXN-10486,2026-10-27 23:49,Sea Salt Kettle Chips,Snacks,2,3.79
+TXN-10486,2026-10-27 23:49,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10487,2026-09-06 09:34,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10487,2026-09-06 09:34,Baby Spinach,Produce,2,3.49
+TXN-10487,2026-09-06 09:34,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10487,2026-09-06 09:34,Fresh Avocados,Produce,2,3.99
+TXN-10487,2026-09-06 09:34,Matcha Green Tea,Beverages,1,8.99
+TXN-10488,2026-09-12 07:42,Orange Juice,Beverages,1,4.79
+TXN-10488,2026-09-12 07:42,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10489,2026-10-11 21:20,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10489,2026-10-11 21:20,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10489,2026-10-11 21:20,Matcha Green Tea,Beverages,1,8.99
+TXN-10489,2026-10-11 21:20,Roasted Almonds,Snacks,3,6.49
+TXN-10490,2026-09-21 18:05,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10490,2026-09-21 18:05,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10491,2026-10-14 19:36,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10491,2026-10-14 19:36,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10491,2026-10-14 19:36,Fresh Basil,Produce,1,2.49
+TXN-10491,2026-10-14 19:36,Roma Tomatoes,Produce,1,2.79
+TXN-10491,2026-10-14 19:36,San Marzano Tomato Sauce,Pantry,1,4.49
+TXN-10492,2026-09-24 09:46,Artisan Penne Pasta,Pantry,2,2.99
+TXN-10492,2026-09-24 09:46,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10492,2026-09-24 09:46,Roma Tomatoes,Produce,1,2.79
+TXN-10493,2026-09-28 10:28,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10493,2026-09-28 10:28,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10493,2026-09-28 10:28,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10494,2026-09-11 00:31,Corn Tortillas,Bakery,2,3.49
+TXN-10494,2026-09-11 00:31,Fresh Avocados,Produce,1,3.99
+TXN-10494,2026-09-11 00:31,Limes (Bag),Produce,1,2.99
+TXN-10494,2026-09-11 00:31,Matcha Green Tea,Beverages,3,8.99
+TXN-10494,2026-09-11 00:31,Salsa Verde,Pantry,1,3.99
+TXN-10494,2026-09-11 00:31,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10495,2026-09-09 07:41,Artisan Sourdough Bread,Bakery,1,5.99
+TXN-10495,2026-09-09 07:41,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10495,2026-09-09 07:41,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10496,2026-10-28 07:53,Croissants (4-Pack),Bakery,2,5.49
+TXN-10496,2026-10-28 07:53,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10496,2026-10-28 07:53,Matcha Green Tea,Beverages,1,8.99
+TXN-10496,2026-10-28 07:53,Orange Juice,Beverages,1,4.79
+TXN-10497,2026-09-03 03:07,Croissants (4-Pack),Bakery,1,5.49
+TXN-10497,2026-09-03 03:07,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10497,2026-09-03 03:07,Orange Juice,Beverages,2,4.79
+TXN-10498,2026-10-10 15:30,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10498,2026-10-10 15:30,Roma Tomatoes,Produce,1,2.79
+TXN-10498,2026-10-10 15:30,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10498,2026-10-10 15:30,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10498,2026-10-10 15:30,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10499,2026-10-30 08:29,Corn Tortillas,Bakery,1,3.49
+TXN-10499,2026-10-30 08:29,Fresh Avocados,Produce,2,3.99
+TXN-10499,2026-10-30 08:29,Fresh Blueberries,Produce,1,4.49
+TXN-10499,2026-10-30 08:29,Salsa Verde,Pantry,1,3.99
+TXN-10499,2026-10-30 08:29,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10500,2026-10-31 03:23,Corn Tortillas,Bakery,3,3.49
+TXN-10500,2026-10-31 03:23,Limes (Bag),Produce,1,2.99
+TXN-10500,2026-10-31 03:23,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10500,2026-10-31 03:23,Salsa Verde,Pantry,1,3.99
+TXN-10501,2026-09-09 04:32,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10501,2026-09-09 04:32,Matcha Green Tea,Beverages,3,8.99
+TXN-10501,2026-09-09 04:32,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10501,2026-09-09 04:32,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10501,2026-09-09 04:32,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10502,2026-09-17 05:55,Croissants (4-Pack),Bakery,3,5.49
+TXN-10502,2026-09-17 05:55,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10502,2026-09-17 05:55,Greek Yogurt,Dairy & Eggs,2,5.49
+TXN-10503,2026-10-22 01:05,Aged Parmesan Cheese,Dairy & Eggs,2,6.99
+TXN-10503,2026-10-22 01:05,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10503,2026-10-22 01:05,Fresh Basil,Produce,1,2.49
+TXN-10503,2026-10-22 01:05,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10503,2026-10-22 01:05,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10504,2026-09-10 14:47,Croissants (4-Pack),Bakery,1,5.49
+TXN-10504,2026-09-10 14:47,Free-Range Eggs,Dairy & Eggs,2,5.29
+TXN-10504,2026-09-10 14:47,Orange Juice,Beverages,1,4.79
+TXN-10505,2026-09-10 09:09,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10505,2026-09-10 09:09,Corn Tortillas,Bakery,1,3.49
+TXN-10505,2026-09-10 09:09,Croissants (4-Pack),Bakery,1,5.49
+TXN-10505,2026-09-10 09:09,Matcha Green Tea,Beverages,1,8.99
+TXN-10506,2026-10-28 15:17,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10506,2026-10-28 15:17,Oat Milk,Dairy & Eggs,1,4.29
+TXN-10506,2026-10-28 15:17,Orange Juice,Beverages,2,4.79
+TXN-10506,2026-10-28 15:17,Raw Wildflower Honey,Pantry,3,7.49
+TXN-10506,2026-10-28 15:17,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10506,2026-10-28 15:17,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10507,2026-09-16 07:13,Corn Tortillas,Bakery,1,3.49
+TXN-10507,2026-09-16 07:13,Fresh Avocados,Produce,2,3.99
+TXN-10507,2026-09-16 07:13,Salsa Verde,Pantry,1,3.99
+TXN-10507,2026-09-16 07:13,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10508,2026-09-29 21:31,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10508,2026-09-29 21:31,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10508,2026-09-29 21:31,Roasted Almonds,Snacks,1,6.49
+TXN-10509,2026-10-02 18:27,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10509,2026-10-02 18:27,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10509,2026-10-02 18:27,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10509,2026-10-02 18:27,Roasted Almonds,Snacks,1,6.49
+TXN-10509,2026-10-02 18:27,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10510,2026-09-15 21:50,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10510,2026-09-15 21:50,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10510,2026-09-15 21:50,Raw Wildflower Honey,Pantry,1,7.49
+TXN-10511,2026-09-12 14:43,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10511,2026-09-12 14:43,Free-Range Eggs,Dairy & Eggs,3,5.29
+TXN-10511,2026-09-12 14:43,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10511,2026-09-12 14:43,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10512,2026-10-28 11:34,Arabica Coffee Beans,Beverages,1,11.99
+TXN-10512,2026-10-28 11:34,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10512,2026-10-28 11:34,Orange Juice,Beverages,1,4.79
+TXN-10512,2026-10-28 11:34,Sparkling Mineral Water,Beverages,1,5.49
+TXN-10513,2026-10-04 05:27,Artisan Penne Pasta,Pantry,1,2.99
+TXN-10513,2026-10-04 05:27,Corn Tortillas,Bakery,1,3.49
+TXN-10513,2026-10-04 05:27,Extra Virgin Olive Oil,Pantry,1,9.99
+TXN-10513,2026-10-04 05:27,Fresh Avocados,Produce,1,3.99
+TXN-10513,2026-10-04 05:27,Limes (Bag),Produce,1,2.99
+TXN-10513,2026-10-04 05:27,Salsa Verde,Pantry,2,3.99
+TXN-10513,2026-10-04 05:27,Sharp Cheddar Cheese,Dairy & Eggs,1,4.79
+TXN-10514,2026-10-09 07:01,Croissants (4-Pack),Bakery,1,5.49
+TXN-10514,2026-10-09 07:01,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10514,2026-10-09 07:01,Fresh Basil,Produce,2,2.49
+TXN-10514,2026-10-09 07:01,Orange Juice,Beverages,1,4.79
+TXN-10514,2026-10-09 07:01,Sharp Cheddar Cheese,Dairy & Eggs,2,4.79
+TXN-10515,2026-09-11 09:16,Artisan Sourdough Bread,Bakery,2,5.99
+TXN-10515,2026-09-11 09:16,Croissants (4-Pack),Bakery,1,5.49
+TXN-10515,2026-09-11 09:16,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10515,2026-09-11 09:16,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10515,2026-09-11 09:16,Organic Whole Milk,Dairy & Eggs,2,4.49
+TXN-10516,2026-09-27 03:31,Aged Parmesan Cheese,Dairy & Eggs,1,6.99
+TXN-10516,2026-09-27 03:31,Fresh Basil,Produce,2,2.49
+TXN-10516,2026-09-27 03:31,San Marzano Tomato Sauce,Pantry,2,4.49
+TXN-10517,2026-10-14 14:24,Croissants (4-Pack),Bakery,2,5.49
+TXN-10517,2026-10-14 14:24,Free-Range Eggs,Dairy & Eggs,1,5.29
+TXN-10517,2026-10-14 14:24,Orange Juice,Beverages,2,4.79
+TXN-10518,2026-10-28 02:30,Corn Tortillas,Bakery,1,3.49
+TXN-10518,2026-10-28 02:30,Fresh Avocados,Produce,2,3.99
+TXN-10518,2026-10-28 02:30,Grass-Fed Butter,Dairy & Eggs,1,4.99
+TXN-10518,2026-10-28 02:30,Limes (Bag),Produce,1,2.99
+TXN-10518,2026-10-28 02:30,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10519,2026-09-09 02:16,Arabica Coffee Beans,Beverages,2,11.99
+TXN-10519,2026-09-09 02:16,Croissants (4-Pack),Bakery,1,5.49
+TXN-10519,2026-09-09 02:16,Organic Whole Milk,Dairy & Eggs,1,4.49
+TXN-10520,2026-10-31 06:13,Brioche Burger Buns,Bakery,2,4.49
+TXN-10520,2026-10-31 06:13,Dark Chocolate 70%,Snacks,1,4.29
+TXN-10520,2026-10-31 06:13,Fresh Avocados,Produce,1,3.99
+TXN-10520,2026-10-31 06:13,Roasted Almonds,Snacks,1,6.49
+TXN-10520,2026-10-31 06:13,Sea Salt Kettle Chips,Snacks,1,3.79
+TXN-10005,2026-09-02 10:12,  Organic Whole Milk ,Dairy & Eggs,1,4.49
+TXN-10012,2026-09-03 14:20,Artisan Sourdough Bread,Bakery,0,5.99
+C10099,2026-09-05 16:40,Arabica Coffee Beans,Beverages,-1,11.99
+TXN-10150,2026-09-10 09:05,,Unknown,1,0.00
+TXN-10201,2026-09-15 11:30,POSTAGE,Service,1,5.00

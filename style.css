@@ -1,0 +1,39 @@
+:root { --ink: #18332e; --forest: #20554a; --cream: #f7f4ec; --orange: #ee7548; --line: #ded9cc; }
+* { box-sizing: border-box; }
+body { background: var(--cream); color: var(--ink); font-family: "DM Sans", sans-serif; }
+.dashboard-nav { background: var(--ink); min-height: 70px; }
+.navbar-brand { font-weight: 700; font-size: 1.2rem; letter-spacing: .2px; }
+.brand-mark { background: var(--orange); border-radius: 50%; display: inline-grid; height: 30px; width: 30px; place-items: center; margin-right: 8px; font-family: Georgia, serif; }
+.nav-caption { color: #cdd8d4; font-size: .85rem; }
+.hero { background: var(--forest); border-radius: 18px; color: white; padding: 34px 42px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; }
+.eyebrow, .metric-label { font-size: .7rem; font-weight: 700; letter-spacing: 1.3px; margin: 0 0 9px; color: #ffbc9e; }
+h1 { font-family: "Playfair Display", serif; font-size: clamp(2rem, 4vw, 3.25rem); margin: 0; }
+h1 em { color: #ffb08b; }
+.hero-text { color: #d7e5df; margin: 10px 0 0; max-width: 560px; }
+.hero-icon { border: 1px solid #8aafa4; color: #ffb08b; border-radius: 50%; font-size: 54px; line-height: 1; padding: 24px; transform: rotate(-10deg); }
+.metric-card, .panel { background: #fffdf8; border: 1px solid var(--line); border-radius: 13px; }
+.metric-card { min-height: 130px; padding: 21px; display: flex; flex-direction: column; justify-content: center; }
+.metric-card strong { font: 700 2rem "Playfair Display", serif; line-height: 1; }
+.metric-card small { color: #72817d; margin-top: 7px; }
+.metric-file { font-weight: 600; color: var(--forest); overflow-wrap: anywhere; }
+.panel { padding: 25px; box-shadow: 0 8px 24px rgba(28, 54, 47, .04); }
+.panel-heading { align-items: center; display: flex; gap: 10px; }
+.panel-heading span { color: var(--orange); font-size: .76rem; font-weight: 700; }
+.panel-heading h2 { font-family: "Playfair Display", serif; font-size: 1.28rem; margin: 0; }
+.panel-heading b { background: #e8f0ed; border-radius: 10px; color: var(--forest); font: 600 .75rem "DM Sans", sans-serif; padding: 3px 7px; }
+.panel-help { color: #657570; font-size: .87rem; margin: 13px 0 18px; }
+.form-label { font-weight: 700; font-size: .85rem; width: 100%; }
+.form-label span { color: #778681; display: block; font-size: .74rem; font-weight: 400; margin-top: 2px; }
+.form-control, .form-select { border-color: #d2d8d3; padding: .6rem .7rem; }
+.form-control:focus, .form-select:focus { border-color: var(--forest); box-shadow: 0 0 0 .2rem rgba(32,85,74,.14); }
+.btn-dark { background: var(--ink); border-color: var(--ink); }.btn-dark:hover { background: #071e19; }
+.btn-accent { background: var(--orange); border-color: var(--orange); color: white; font-weight: 700; }.btn-accent:hover { background: #d85c31; color: white; }
+.btn-link { color: var(--forest); font-size: .85rem; text-decoration: none; }.btn-link:hover { color: var(--orange); }
+.chart-box { height: 285px; margin-top: 18px; }
+.small-chart { height: 210px; margin-top: 18px; }
+.itemset-list { display: grid; gap: 9px; }.itemset { border-left: 3px solid var(--orange); background: #f9f6ef; border-radius: 0 7px 7px 0; font-size: .83rem; padding: 8px 10px; }.itemset small { color: #6e7e78; display: block; margin-top: 2px; }
+.category-list { display: grid; gap: 8px; }.category { align-items: center; border-bottom: 1px solid #eeeae1; display: flex; font-size: .85rem; justify-content: space-between; padding: 7px 0; }.category b { background: #e8f0ed; border-radius: 9px; color: var(--forest); font-size: .7rem; padding: 3px 7px; }
+.rule-table { font-size: .84rem; margin: 0; }.rule-table th { color: #71807b; font-size: .7rem; letter-spacing: .5px; text-transform: uppercase; white-space: nowrap; }.rule-table td { border-color: #eeeae1; }.rule-table td:last-child { color: var(--orange); font-weight: 700; }
+.basket-select option { padding: 6px; }.recommendation-list { list-style: none; padding: 0; }.recommendation-list li { background: #f0f5f2; border-radius: 8px; margin-bottom: 8px; padding: 10px 12px; }.recommendation-list strong { color: var(--forest); }
+footer { color: #75827e; font-size: .78rem; }
+@media (max-width: 576px) { .hero { padding: 28px; }.hero-icon { display: none; }.nav-caption { display: none; }.panel { padding: 19px; } }

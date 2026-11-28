@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BasketWise | Market Basket Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark dashboard-nav">
+    <div class="container">
+      <a class="navbar-brand" href="#"><span class="brand-mark">B</span> BasketWise</a>
+      <span class="nav-caption">Market Basket Analysis Dashboard</span>
+    </div>
+  </nav>
+
+  <main class="container py-4 py-lg-5">
+    <section class="hero mb-4">
+      <div><p class="eyebrow">RETAIL INTELLIGENCE</p><h1>Discover what shoppers buy <em>together.</em></h1><p class="hero-text">Use Apriori association rules to find product bundles and cross-sell opportunities.</p></div>
+      <div class="hero-icon">⌘</div>
+    </section>
+    <div id="message"></div>
+
+    <section class="row g-3 mb-4">
+      <div class="col-sm-6 col-lg-3"><div class="metric-card"><span class="metric-label">ACTIVE DATASET</span><span id="filename" class="metric-file">Loading...</span></div></div>
+      <div class="col-sm-6 col-lg-3"><div class="metric-card"><span class="metric-label">TRANSACTIONS</span><strong id="transactions">0</strong><small>shopping baskets</small></div></div>
+      <div class="col-sm-6 col-lg-3"><div class="metric-card"><span class="metric-label">UNIQUE PRODUCTS</span><strong id="items">0</strong><small>available to analyse</small></div></div>
+      <div class="col-sm-6 col-lg-3"><div class="metric-card"><span class="metric-label">AVERAGE BASKET</span><strong id="average-basket">0</strong><small>items per basket</small></div></div>
+    </section>
+
+    <div class="row g-4">
+      <aside class="col-lg-4">
+        <div class="panel mb-4"><div class="panel-heading"><span>01</span><h2>Dataset</h2></div>
+          <p class="panel-help">Upload a CSV file with <code>TransactionID</code> and <code>Item</code> columns.</p>
+          <form id="upload-form"><input id="file" class="form-control mb-2" type="file" accept=".csv" required><button class="btn btn-dark w-100">Upload new data</button></form>
+          <button id="reset" class="btn btn-link w-100 mt-2">↻ Restore sample data</button>
+        </div>
+        <div class="panel"><div class="panel-heading"><span>02</span><h2>Rule settings</h2></div>
+          <label class="form-label">Minimum support <span>How often a bundle appears</span></label><input id="support" class="form-control mb-3" type="number" value="0.03" min="0.001" max="1" step="0.01">
+          <label class="form-label">Minimum confidence <span>How reliable the suggestion is</span></label><input id="confidence" class="form-control mb-3" type="number" value="0.30" min="0.01" max="1" step="0.05">
+          <label class="form-label">Minimum lift <span>Above 1 means a positive link</span></label><input id="lift" class="form-control mb-3" type="number" value="1" min="0" step="0.1">
+          <div class="row g-2 mb-3"><div class="col-6"><label class="form-label">Max itemset size</label><select id="max-length" class="form-select"><option value="2">2 products</option><option value="3" selected>3 products</option><option value="4">4 products</option><option value="5">5 products</option></select></div><div class="col-6"><label class="form-label">Sort rules by</label><select id="sort-by" class="form-select"><option value="lift">Lift</option><option value="confidence">Confidence</option><option value="support">Support</option></select></div></div>
+          <button id="analyse" class="btn btn-accent w-100">Run Apriori analysis</button>
+        </div>
+      </aside>
+
+      <section class="col-lg-8">
+        <div class="panel mb-4"><div class="panel-heading"><span>03</span><h2>Most purchased products</h2></div><div class="chart-box"><canvas id="items-chart"></canvas></div></div>
+        <div class="row g-4 mb-4">
+          <div class="col-md-6"><div class="panel h-100"><div class="panel-heading"><span>04</span><h2>Basket size</h2></div><div class="small-chart"><canvas id="basket-chart"></canvas></div></div></div>
+          <div class="col-md-6"><div class="panel h-100"><div class="panel-heading"><span>05</span><h2>Rule quality</h2></div><div class="small-chart"><canvas id="quality-chart"></canvas></div></div></div>
+        </div>
+        <div class="row g-4 mb-4">
+          <div class="col-md-7"><div class="panel h-100"><div class="panel-heading"><span>06</span><h2>Frequent bundles</h2></div><div id="itemsets" class="itemset-list mt-3"></div></div></div>
+          <div class="col-md-5"><div class="panel h-100"><div class="panel-heading"><span>07</span><h2>Categories</h2></div><div id="categories" class="category-list mt-3"></div></div></div>
+        </div>
+        <div class="panel mb-4"><div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3"><div class="panel-heading mb-0"><span>08</span><h2>Association rules <b id="rule-count">0</b></h2></div><a href="/api/export" class="btn btn-outline-dark btn-sm">↓ Export CSV</a></div>
+          <input id="rule-search" class="form-control mb-3" placeholder="Search by product name...">
+          <div class="table-responsive"><table class="table rule-table align-middle"><thead><tr><th>If customer buys</th><th>Then suggest</th><th>Support</th><th>Confidence</th><th>Lift</th></tr></thead><tbody id="rules-table"></tbody></table></div>
+        </div>
+        <div class="panel recommendation-panel"><div class="panel-heading"><span>09</span><h2>Bundle recommender</h2></div><p class="panel-help">Choose products in a shopper's basket and get the next best suggestions.</p>
+          <select id="basket-items" class="form-select basket-select" multiple size="6"></select><button id="recommend" class="btn btn-dark mt-3">Find matching products</button><ul id="recommendations" class="recommendation-list mt-3 mb-0"></ul>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="text-center py-4">Built with Flask, Pandas, mlxtend and Chart.js</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Dummy grocery dataset for quick start
+# Columns: TransactionID,Item
+TXN-0001,Organic Whole Milk
+TXN-0001,Artisan Sourdough Bread
+TXN-0001,Free-Range Eggs
+TXN-0001,Grass-Fed Butter
+TXN-0002,Organic Whole Milk
+TXN-0002,Fresh Avocados
+TXN-0002,Corn Tortillas
+TXN-0003,Artisan Penne Pasta
+TXN-0003,San Marzano Tomato Sauce
+TXN-0003,Aged Parmesan Cheese
+TXN-0003,Fresh Basil
+TXN-0004,Organic Whole Milk
+TXN-0004,Free-Range Eggs
+TXN-0004,Organic Bananas
+TXN-0004,Greek Yogurt
+TXN-0005,Matcha Green Tea
+TXN-0005,Oat Milk
+TXN-0005,Raw Wildflower Honey
+TXN-0006,Sea Salt Kettle Chips
+TXN-0006,Sparkling Mineral Water
+TXN-0006,Dark Chocolate 70%
+TXN-0007,Free-Range Eggs
+TXN-0007,Baby Spinach
+TXN-0007,Fresh Avocados
+TXN-0007,Artisan Sourdough Bread
